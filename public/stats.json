@@ -1,32 +1,32 @@
 {
- "updated": "2026-11-28T20:22:02+00:00",
+ "updated": "2026-11-28T20:41:36+00:00",
  "source": "portal+photos",
  "since": "2025-10-04",
  "all_time": {
-  "count": 963,
-  "total": 263149.0,
+  "count": 965,
+  "total": 263449.0,
   "biggest": 2500.0,
-  "average": 273.26
+  "average": 273.0
  },
  "last_7": {
-  "count": 64,
-  "total": 12100.0,
+  "count": 66,
+  "total": 12400.0,
   "biggest": 1000.0,
-  "average": 189.06
+  "average": 187.88
  },
  "last_30": {
-  "count": 227,
-  "total": 51190.0,
+  "count": 229,
+  "total": 51490.0,
   "biggest": 2000.0,
-  "average": 225.51
+  "average": 224.85
  },
  "last_365": {
-  "count": 957,
-  "total": 257149.0,
+  "count": 959,
+  "total": 257449.0,
   "biggest": 2500.0,
-  "average": 268.7
+  "average": 268.46
  },
- "per_week_average": 5832.33,
+ "per_week_average": 5839.36,
  "full_since": "2026-02-02",
  "biggest_win": {
   "date": "2026-09-15",
@@ -52,7 +52,7 @@
   },
   {
    "tier": "$100\u2013$499",
-   "count": 784
+   "count": 786
   },
   {
    "tier": "Under $100",
@@ -82,8 +82,8 @@
   },
   {
    "game": "Merry & Bright",
-   "count": 26,
-   "total": 6300.0
+   "count": 27,
+   "total": 6500.0
   },
   {
    "game": "JACKPOT",
@@ -127,8 +127,8 @@
   },
   {
    "game": "Million Dollar Win It All",
-   "count": 10,
-   "total": 2800.0
+   "count": 11,
+   "total": 2900.0
   },
   {
    "game": "MONOPOLY SECRET VAULT",
@@ -139,8 +139,8 @@
  "by_month": [
   {
    "month": "2026-11",
-   "total": 43800.0,
-   "count": 190
+   "total": 44100.0,
+   "count": 192
   },
   {
    "month": "2026-10",
@@ -211,7 +211,7 @@
   },
   {
    "day": "Saturday",
-   "count": 86
+   "count": 88
   },
   {
    "day": "Sunday",

@@ -1,6 +1,22 @@
 {
   "winners": [
     {
+      "id": "14ZUqTrZ1LQQViTzg3cupQUkzrdGdDJgk",
+      "date": "2026-11-28T20:21:18.673Z",
+      "image": "/winners/14ZUqTrZ1LQQViTzg3cupQUkzrdGdDJgk.jpg",
+      "amount": 200.0,
+      "store": "South Williamsport",
+      "game": "Merry & Bright"
+    },
+    {
+      "id": "19vBM8TTcds12NdPei0G0btaASANGh5HN",
+      "date": "2026-11-28T20:19:47.632Z",
+      "image": "/winners/19vBM8TTcds12NdPei0G0btaASANGh5HN.jpg",
+      "amount": 100.0,
+      "store": "South Williamsport",
+      "game": "Million Dollar Win It All"
+    },
+    {
       "id": "1Jqf2wpm0n1JBI0sYwAuewKoWIITxFP6s",
       "date": "2026-11-28T20:00:03.741Z",
       "image": "/winners/1Jqf2wpm0n1JBI0sYwAuewKoWIITxFP6s.jpg",

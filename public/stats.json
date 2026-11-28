@@ -1,32 +1,32 @@
 {
- "updated": "2026-11-28T19:41:28+00:00",
+ "updated": "2026-11-28T20:03:04+00:00",
  "source": "portal+photos",
  "since": "2025-10-04",
  "all_time": {
-  "count": 962,
-  "total": 262149.0,
+  "count": 963,
+  "total": 263149.0,
   "biggest": 2500.0,
-  "average": 272.5
+  "average": 273.26
  },
  "last_7": {
-  "count": 63,
-  "total": 11100.0,
-  "biggest": 500.0,
-  "average": 176.19
+  "count": 64,
+  "total": 12100.0,
+  "biggest": 1000.0,
+  "average": 189.06
  },
  "last_30": {
-  "count": 226,
-  "total": 50190.0,
+  "count": 227,
+  "total": 51190.0,
   "biggest": 2000.0,
-  "average": 222.08
+  "average": 225.51
  },
  "last_365": {
-  "count": 956,
-  "total": 256149.0,
+  "count": 957,
+  "total": 257149.0,
   "biggest": 2500.0,
-  "average": 267.94
+  "average": 268.7
  },
- "per_week_average": 5808.92,
+ "per_week_average": 5832.33,
  "full_since": "2026-02-02",
  "biggest_win": {
   "date": "2026-09-15",
@@ -44,7 +44,7 @@
   },
   {
    "tier": "$1,000\u2013$9,999",
-   "count": 53
+   "count": 54
   },
   {
    "tier": "$500\u2013$999",
@@ -126,12 +126,12 @@
    "total": 3053.0
   },
   {
-   "game": "MONOPOLY SECRET VAULT",
-   "count": 1,
-   "total": 2500.0
+   "game": "Million Dollar Win It All",
+   "count": 10,
+   "total": 2800.0
   },
   {
-   "game": "$2,500 FESTIVE FRENZY",
+   "game": "MONOPOLY SECRET VAULT",
    "count": 1,
    "total": 2500.0
   }
@@ -139,8 +139,8 @@
  "by_month": [
   {
    "month": "2026-11",
-   "total": 42800.0,
-   "count": 189
+   "total": 43800.0,
+   "count": 190
   },
   {
    "month": "2026-10",
@@ -211,7 +211,7 @@
   },
   {
    "day": "Saturday",
-   "count": 85
+   "count": 86
   },
   {
    "day": "Sunday",

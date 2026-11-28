@@ -1,6 +1,71 @@
 {
- "updated": "2026-11-28T18:23:30+00:00",
+ "updated": "2026-11-28T19:21:57+00:00",
  "draws": [
+  {
+   "game": "Treasure Hunt",
+   "slug": "treasure-hunt",
+   "date": "11/28/2026",
+   "draw": "",
+   "numbers": [
+    "1",
+    "8",
+    "9",
+    "14",
+    "29"
+   ],
+   "next_jackpot": "$28,000",
+   "next_draw": "11/29/2026"
+  },
+  {
+   "game": "PICK 5",
+   "slug": "pick-5",
+   "date": "11/28/2026",
+   "draw": "Day",
+   "numbers": [
+    "5",
+    "4",
+    "0",
+    "2",
+    "3"
+   ],
+   "wild_ball": "7"
+  },
+  {
+   "game": "PICK 4",
+   "slug": "pick-4",
+   "date": "11/28/2026",
+   "draw": "Day",
+   "numbers": [
+    "2",
+    "2",
+    "5",
+    "0"
+   ],
+   "wild_ball": "7"
+  },
+  {
+   "game": "PICK 3",
+   "slug": "pick-3",
+   "date": "11/28/2026",
+   "draw": "Day",
+   "numbers": [
+    "9",
+    "7",
+    "3"
+   ],
+   "wild_ball": "7"
+  },
+  {
+   "game": "PICK 2",
+   "slug": "pick-2",
+   "date": "11/28/2026",
+   "draw": "Day",
+   "numbers": [
+    "7",
+    "0"
+   ],
+   "wild_ball": "7"
+  },
   {
    "game": "Treasure Hunt",
    "slug": "treasure-hunt",

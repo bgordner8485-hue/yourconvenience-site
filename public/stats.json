@@ -1,32 +1,32 @@
 {
- "updated": "2026-11-29T18:41:25+00:00",
+ "updated": "2026-11-29T19:02:13+00:00",
  "source": "portal+photos",
  "since": "2025-10-04",
  "all_time": {
-  "count": 966,
-  "total": 263549.0,
+  "count": 967,
+  "total": 264049.0,
   "biggest": 2500.0,
-  "average": 272.83
+  "average": 273.06
  },
  "last_7": {
-  "count": 61,
-  "total": 11800.0,
+  "count": 62,
+  "total": 12300.0,
   "biggest": 1000.0,
-  "average": 193.44
+  "average": 198.39
  },
  "last_30": {
-  "count": 216,
-  "total": 49390.0,
+  "count": 217,
+  "total": 49890.0,
   "biggest": 2000.0,
-  "average": 228.66
+  "average": 229.91
  },
  "last_365": {
-  "count": 959,
-  "total": 256524.0,
+  "count": 960,
+  "total": 257024.0,
   "biggest": 2500.0,
-  "average": 267.49
+  "average": 267.73
  },
- "per_week_average": 5822.23,
+ "per_week_average": 5833.89,
  "full_since": "2026-02-02",
  "biggest_win": {
   "date": "2026-09-15",
@@ -48,7 +48,7 @@
   },
   {
    "tier": "$500\u2013$999",
-   "count": 125
+   "count": 126
   },
   {
    "tier": "$100\u2013$499",
@@ -76,14 +76,14 @@
    "total": 12500.0
   },
   {
-   "game": "Cash Money",
-   "count": 29,
+   "game": "Merry & Bright",
+   "count": 28,
    "total": 7000.0
   },
   {
-   "game": "Merry & Bright",
-   "count": 27,
-   "total": 6500.0
+   "game": "Cash Money",
+   "count": 29,
+   "total": 7000.0
   },
   {
    "game": "JACKPOT",
@@ -139,8 +139,8 @@
  "by_month": [
   {
    "month": "2026-11",
-   "total": 44200.0,
-   "count": 193
+   "total": 44700.0,
+   "count": 194
   },
   {
    "month": "2026-10",
@@ -215,7 +215,7 @@
   },
   {
    "day": "Sunday",
-   "count": 124
+   "count": 125
   }
  ],
  "portal_through": "2026-10-27",

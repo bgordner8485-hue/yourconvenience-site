@@ -1,6 +1,30 @@
 {
   "winners": [
     {
+      "id": "1VaVG71MJK762AR8ZXIUfh-E535xOxXn4",
+      "date": "2026-11-30T02:33:26.566Z",
+      "image": "/winners/1VaVG71MJK762AR8ZXIUfh-E535xOxXn4.jpg",
+      "amount": 500.0,
+      "store": "South Williamsport",
+      "game": "Triple Red 777"
+    },
+    {
+      "id": "1fRV_DyGCEUTaKBsoByqaVPkyWH03qqgY",
+      "date": "2026-11-30T02:32:30.651Z",
+      "image": "/winners/1fRV_DyGCEUTaKBsoByqaVPkyWH03qqgY.jpg",
+      "amount": 100.0,
+      "store": "South Williamsport",
+      "game": "Merry & Bright"
+    },
+    {
+      "id": "1BO1TSR0Rc3e90tJiMHpqWoxs3uEAnywj",
+      "date": "2026-11-30T02:31:53.355Z",
+      "image": "/winners/1BO1TSR0Rc3e90tJiMHpqWoxs3uEAnywj.jpg",
+      "amount": 100.0,
+      "store": "South Williamsport",
+      "game": "Merry & Bright"
+    },
+    {
       "id": "1g9kjsXlR8VGf9XqhncstUyI6SNLTV__Z",
       "date": "2026-11-29T18:46:25.959Z",
       "image": "/winners/1g9kjsXlR8VGf9XqhncstUyI6SNLTV__Z.jpg",

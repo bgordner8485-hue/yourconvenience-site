@@ -1,32 +1,32 @@
 {
- "updated": "2026-11-30T19:41:38+00:00",
+ "updated": "2026-11-30T20:03:47+00:00",
  "source": "portal+photos",
  "since": "2025-10-04",
  "all_time": {
-  "count": 970,
-  "total": 264749.0,
+  "count": 973,
+  "total": 265549.0,
   "biggest": 2500.0,
-  "average": 272.94
+  "average": 272.92
  },
  "last_7": {
-  "count": 61,
-  "total": 11800.0,
+  "count": 64,
+  "total": 12600.0,
   "biggest": 1000.0,
-  "average": 193.44
+  "average": 196.88
  },
  "last_30": {
-  "count": 205,
-  "total": 47540.0,
+  "count": 208,
+  "total": 48340.0,
   "biggest": 2000.0,
-  "average": 231.9
+  "average": 232.4
  },
  "last_365": {
-  "count": 963,
-  "total": 257724.0,
+  "count": 966,
+  "total": 258524.0,
   "biggest": 2500.0,
-  "average": 267.63
+  "average": 267.62
  },
- "per_week_average": 5830.79,
+ "per_week_average": 5849.4,
  "full_since": "2026-02-02",
  "biggest_win": {
   "date": "2026-09-15",
@@ -48,11 +48,11 @@
   },
   {
    "tier": "$500\u2013$999",
-   "count": 127
+   "count": 128
   },
   {
    "tier": "$100\u2013$499",
-   "count": 789
+   "count": 791
   },
   {
    "tier": "Under $100",
@@ -77,8 +77,8 @@
   },
   {
    "game": "Merry & Bright",
-   "count": 30,
-   "total": 7200.0
+   "count": 31,
+   "total": 7700.0
   },
   {
    "game": "Cash Money",
@@ -139,8 +139,8 @@
  "by_month": [
   {
    "month": "2026-11",
-   "total": 45400.0,
-   "count": 197
+   "total": 46200.0,
+   "count": 200
   },
   {
    "month": "2026-10",
@@ -191,7 +191,7 @@
  "by_weekday": [
   {
    "day": "Monday",
-   "count": 152
+   "count": 155
   },
   {
    "day": "Tuesday",

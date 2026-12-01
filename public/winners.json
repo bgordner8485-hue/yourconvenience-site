@@ -1,6 +1,22 @@
 {
   "winners": [
     {
+      "id": "1pJL9qb7CKyJCEJZOXrF5G5cOF5djllXS",
+      "date": "2026-12-01T15:55:13.161Z",
+      "image": "/winners/1pJL9qb7CKyJCEJZOXrF5G5cOF5djllXS.jpg",
+      "amount": 500.0,
+      "store": "South Williamsport",
+      "game": "Million Dollar Win It All"
+    },
+    {
+      "id": "1CYkWu5pQwTsSMCGYAvtc40qzUnz-Djum",
+      "date": "2026-12-01T15:54:19.917Z",
+      "image": "/winners/1CYkWu5pQwTsSMCGYAvtc40qzUnz-Djum.jpg",
+      "amount": 100.0,
+      "store": "South Williamsport",
+      "game": "Snake, Rattle & Roll"
+    },
+    {
       "id": "1KH9VHMQ8IDxJaqQW9kIZev037OC76BSU",
       "date": "2026-12-01T14:28:58.625Z",
       "image": "/winners/1KH9VHMQ8IDxJaqQW9kIZev037OC76BSU.jpg",

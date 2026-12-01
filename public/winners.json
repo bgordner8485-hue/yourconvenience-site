@@ -1,6 +1,14 @@
 {
   "winners": [
     {
+      "id": "1Jr8kcJp9bRHcki_eVZi28hO7Wa-wrk2Z",
+      "date": "2026-12-01T12:50:55.680Z",
+      "image": "/winners/1Jr8kcJp9bRHcki_eVZi28hO7Wa-wrk2Z.jpg",
+      "amount": 100.0,
+      "store": "South Williamsport",
+      "game": "Festive"
+    },
+    {
       "id": "1CK6DLba1h1wnPuf7663EEE_aW0qgwg1_",
       "date": "2026-12-01T12:30:02.008Z",
       "image": "/winners/1CK6DLba1h1wnPuf7663EEE_aW0qgwg1_.jpg",

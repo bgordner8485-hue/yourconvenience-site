@@ -1,32 +1,32 @@
 {
- "updated": "2026-12-02T15:31:17+00:00",
+ "updated": "2026-12-02T15:45:23+00:00",
  "source": "portal+photos",
  "since": "2025-10-04",
  "all_time": {
-  "count": 991,
-  "total": 275349.0,
+  "count": 992,
+  "total": 275449.0,
   "biggest": 5000.0,
-  "average": 277.85
+  "average": 277.67
  },
  "last_7": {
-  "count": 68,
-  "total": 20450.0,
+  "count": 69,
+  "total": 20550.0,
   "biggest": 5000.0,
-  "average": 300.74
+  "average": 297.83
  },
  "last_30": {
-  "count": 212,
-  "total": 54600.0,
+  "count": 213,
+  "total": 54700.0,
   "biggest": 5000.0,
-  "average": 257.55
+  "average": 256.81
  },
  "last_365": {
-  "count": 984,
-  "total": 268324.0,
+  "count": 985,
+  "total": 268424.0,
   "biggest": 5000.0,
-  "average": 272.69
+  "average": 272.51
  },
- "per_week_average": 6037.19,
+ "per_week_average": 6039.5,
  "full_since": "2026-02-02",
  "biggest_win": {
   "date": "2026-12-01",
@@ -52,7 +52,7 @@
   },
   {
    "tier": "$100\u2013$499",
-   "count": 804
+   "count": 805
   },
   {
    "tier": "Under $100",
@@ -77,8 +77,8 @@
   },
   {
    "game": "Merry & Bright",
-   "count": 34,
-   "total": 8800.0
+   "count": 35,
+   "total": 8900.0
   },
   {
    "game": "Festive",
@@ -139,8 +139,8 @@
  "by_month": [
   {
    "month": "2026-12",
-   "total": 9800.0,
-   "count": 18
+   "total": 9900.0,
+   "count": 19
   },
   {
    "month": "2026-11",
@@ -204,7 +204,7 @@
   },
   {
    "day": "Wednesday",
-   "count": 138
+   "count": 139
   },
   {
    "day": "Thursday",

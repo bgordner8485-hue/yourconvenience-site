@@ -1,6 +1,14 @@
 {
   "winners": [
     {
+      "id": "1vsPzT0z6q1SK5whxpwQE9aYfQSxbUyql",
+      "date": "2026-12-03T12:12:55.498Z",
+      "image": "/winners/1vsPzT0z6q1SK5whxpwQE9aYfQSxbUyql.jpg",
+      "amount": 250.0,
+      "store": "South Williamsport",
+      "game": "The Game of Life"
+    },
+    {
       "id": "1-A_MJFvF33bwm1ppA9ToEZsRKGmf0HeQ",
       "date": "2026-12-02T15:34:05.389Z",
       "image": "/winners/1-A_MJFvF33bwm1ppA9ToEZsRKGmf0HeQ.jpg",

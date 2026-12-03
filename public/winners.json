@@ -1,6 +1,22 @@
 {
   "winners": [
     {
+      "id": "1KaxwvwPH9-AqhxCRjWLaj4a9qU7yV0CO",
+      "date": "2026-12-03T13:11:01.773Z",
+      "image": "/winners/1KaxwvwPH9-AqhxCRjWLaj4a9qU7yV0CO.jpg",
+      "amount": 150.0,
+      "store": "South Williamsport",
+      "game": "Cash Money"
+    },
+    {
+      "id": "1DUNsodLaUWp5BboPJHRSE0YzJoESjngH",
+      "date": "2026-12-03T13:10:36.613Z",
+      "image": "/winners/1DUNsodLaUWp5BboPJHRSE0YzJoESjngH.jpg",
+      "amount": 150.0,
+      "store": "South Williamsport",
+      "game": "VIP Bonus Cash"
+    },
+    {
       "id": "1vsPzT0z6q1SK5whxpwQE9aYfQSxbUyql",
       "date": "2026-12-03T12:12:55.498Z",
       "image": "/winners/1vsPzT0z6q1SK5whxpwQE9aYfQSxbUyql.jpg",

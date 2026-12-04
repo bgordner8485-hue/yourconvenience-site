@@ -1,46 +1,46 @@
 {
- "updated": "2026-12-04T18:41:41+00:00",
+ "updated": "2026-12-04T19:02:13+00:00",
  "source": "portal+photos",
  "since": "2025-10-04",
  "all_time": {
-  "count": 1003,
-  "total": 278449.0,
-  "biggest": 5000.0,
-  "average": 277.62
+  "count": 1004,
+  "total": 288449.0,
+  "biggest": 10000.0,
+  "average": 287.3
  },
  "last_7": {
-  "count": 55,
-  "total": 19700.0,
-  "biggest": 5000.0,
-  "average": 358.18
+  "count": 56,
+  "total": 29700.0,
+  "biggest": 10000.0,
+  "average": 530.36
  },
  "last_30": {
-  "count": 215,
-  "total": 56450.0,
-  "biggest": 5000.0,
-  "average": 262.56
+  "count": 216,
+  "total": 66450.0,
+  "biggest": 10000.0,
+  "average": 307.64
  },
  "last_365": {
-  "count": 995,
-  "total": 270424.0,
-  "biggest": 5000.0,
-  "average": 271.78
+  "count": 996,
+  "total": 280424.0,
+  "biggest": 10000.0,
+  "average": 281.55
  },
- "per_week_average": 6068.75,
+ "per_week_average": 6298.26,
  "full_since": "2026-02-02",
  "biggest_win": {
-  "date": "2026-12-01",
-  "amount": 5000.0,
-  "game": "Festive"
+  "date": "2026-12-04",
+  "amount": 10000.0,
+  "game": "North Pole Payout"
  },
  "best_day": {
-  "date": "2026-12-01",
-  "total": 8300.0
+  "date": "2026-12-04",
+  "total": 12200.0
  },
  "by_tier": [
   {
    "tier": "$10,000+",
-   "count": 0
+   "count": 1
   },
   {
    "tier": "$1,000\u2013$9,999",
@@ -74,6 +74,11 @@
    "game": "Pick 4 Evening",
    "count": 5,
    "total": 12500.0
+  },
+  {
+   "game": "North Pole Payout",
+   "count": 11,
+   "total": 12350.0
   },
   {
    "game": "Merry & Bright",
@@ -129,18 +134,13 @@
    "game": "Million Dollar Win It All",
    "count": 12,
    "total": 3400.0
-  },
-  {
-   "game": "Match 6",
-   "count": 3,
-   "total": 3053.0
   }
  ],
  "by_month": [
   {
    "month": "2026-12",
-   "total": 12900.0,
-   "count": 30
+   "total": 22900.0,
+   "count": 31
   },
   {
    "month": "2026-11",
@@ -212,7 +212,7 @@
   },
   {
    "day": "Friday",
-   "count": 214
+   "count": 215
   },
   {
    "day": "Saturday",

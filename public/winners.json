@@ -1,6 +1,14 @@
 {
   "winners": [
     {
+      "id": "1dFdb-u9N7B0FjcpojI2EHZ-VAhsETEMZ",
+      "date": "2026-12-04T19:00:28.899Z",
+      "image": "/winners/1dFdb-u9N7B0FjcpojI2EHZ-VAhsETEMZ.jpg",
+      "amount": 10000.0,
+      "store": "South Williamsport",
+      "game": "North Pole Payout"
+    },
+    {
       "id": "1stzcDq6UmJNL_IdWzdflMT6JP6IDl4zw",
       "date": "2026-12-04T16:12:50.990Z",
       "image": "/winners/1stzcDq6UmJNL_IdWzdflMT6JP6IDl4zw.jpg",

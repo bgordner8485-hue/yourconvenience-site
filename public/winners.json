@@ -1,6 +1,22 @@
 {
   "winners": [
     {
+      "id": "1zk9b90MlCsF1FDqafCESgZsDyVsYlh2j",
+      "date": "2026-12-04T14:07:51.430Z",
+      "image": "/winners/1zk9b90MlCsF1FDqafCESgZsDyVsYlh2j.jpg",
+      "amount": 100.0,
+      "store": "South Williamsport",
+      "game": "Merry & Bright"
+    },
+    {
+      "id": "1y-m7Nxf2uVtD8rigyZWRN84zmhtGcucx",
+      "date": "2026-12-04T14:07:29.504Z",
+      "image": "/winners/1y-m7Nxf2uVtD8rigyZWRN84zmhtGcucx.jpg",
+      "amount": 100.0,
+      "store": "South Williamsport",
+      "game": "Festive"
+    },
+    {
       "id": "15pnWnidsBNplblhmSXFAQEtpGd2Crab_",
       "date": "2026-12-04T14:01:50.206Z",
       "image": "/winners/15pnWnidsBNplblhmSXFAQEtpGd2Crab_.jpg",

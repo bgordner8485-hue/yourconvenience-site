@@ -1,32 +1,32 @@
 {
- "updated": "2026-12-04T12:28:54+00:00",
+ "updated": "2026-12-04T12:30:24+00:00",
  "source": "portal+photos",
  "since": "2025-10-04",
  "all_time": {
-  "count": 996,
-  "total": 276249.0,
+  "count": 999,
+  "total": 277049.0,
   "biggest": 5000.0,
-  "average": 277.36
+  "average": 277.33
  },
  "last_7": {
-  "count": 48,
-  "total": 17500.0,
+  "count": 51,
+  "total": 18300.0,
   "biggest": 5000.0,
-  "average": 364.58
+  "average": 358.82
  },
  "last_30": {
-  "count": 208,
-  "total": 54250.0,
+  "count": 211,
+  "total": 55050.0,
   "biggest": 5000.0,
-  "average": 260.82
+  "average": 260.9
  },
  "last_365": {
-  "count": 988,
-  "total": 268224.0,
+  "count": 991,
+  "total": 269024.0,
   "biggest": 5000.0,
-  "average": 271.48
+  "average": 271.47
  },
- "per_week_average": 6018.26,
+ "per_week_average": 6036.62,
  "full_since": "2026-02-02",
  "biggest_win": {
   "date": "2026-12-01",
@@ -48,11 +48,11 @@
   },
   {
    "tier": "$500\u2013$999",
-   "count": 132
+   "count": 133
   },
   {
    "tier": "$100\u2013$499",
-   "count": 809
+   "count": 811
   },
   {
    "tier": "Under $100",
@@ -77,8 +77,8 @@
   },
   {
    "game": "Merry & Bright",
-   "count": 35,
-   "total": 8900.0
+   "count": 36,
+   "total": 9400.0
   },
   {
    "game": "Cash Money",
@@ -97,8 +97,8 @@
   },
   {
    "game": "Let It Snow",
-   "count": 13,
-   "total": 4300.0
+   "count": 14,
+   "total": 4500.0
   },
   {
    "game": "PICK 4",
@@ -122,8 +122,8 @@
   },
   {
    "game": "Snake, Rattle & Roll",
-   "count": 16,
-   "total": 3800.0
+   "count": 17,
+   "total": 3900.0
   },
   {
    "game": "Million Dollar Win It All",
@@ -139,8 +139,8 @@
  "by_month": [
   {
    "month": "2026-12",
-   "total": 10700.0,
-   "count": 23
+   "total": 11500.0,
+   "count": 26
   },
   {
    "month": "2026-11",
@@ -212,7 +212,7 @@
   },
   {
    "day": "Friday",
-   "count": 207
+   "count": 210
   },
   {
    "day": "Saturday",

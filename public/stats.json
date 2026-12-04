@@ -1,32 +1,32 @@
 {
- "updated": "2026-12-04T20:23:36+00:00",
+ "updated": "2026-12-04T20:41:47+00:00",
  "source": "portal+photos",
  "since": "2025-10-04",
  "all_time": {
-  "count": 1005,
-  "total": 288949.0,
+  "count": 1006,
+  "total": 289049.0,
   "biggest": 10000.0,
-  "average": 287.51
+  "average": 287.33
  },
  "last_7": {
-  "count": 57,
-  "total": 30200.0,
+  "count": 58,
+  "total": 30300.0,
   "biggest": 10000.0,
-  "average": 529.82
+  "average": 522.41
  },
  "last_30": {
-  "count": 217,
-  "total": 66950.0,
+  "count": 218,
+  "total": 67050.0,
   "biggest": 10000.0,
-  "average": 308.53
+  "average": 307.57
  },
  "last_365": {
-  "count": 997,
-  "total": 280924.0,
+  "count": 998,
+  "total": 281024.0,
   "biggest": 10000.0,
-  "average": 281.77
+  "average": 281.59
  },
- "per_week_average": 6309.73,
+ "per_week_average": 6312.03,
  "full_since": "2026-02-02",
  "biggest_win": {
   "date": "2026-12-04",
@@ -35,7 +35,7 @@
  },
  "best_day": {
   "date": "2026-12-04",
-  "total": 12700.0
+  "total": 12800.0
  },
  "by_tier": [
   {
@@ -52,7 +52,7 @@
   },
   {
    "tier": "$100\u2013$499",
-   "count": 814
+   "count": 815
   },
   {
    "tier": "Under $100",
@@ -139,8 +139,8 @@
  "by_month": [
   {
    "month": "2026-12",
-   "total": 23400.0,
-   "count": 32
+   "total": 23500.0,
+   "count": 33
   },
   {
    "month": "2026-11",
@@ -212,7 +212,7 @@
   },
   {
    "day": "Friday",
-   "count": 216
+   "count": 217
   },
   {
    "day": "Saturday",

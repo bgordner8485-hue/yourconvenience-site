@@ -1,6 +1,14 @@
 {
   "winners": [
     {
+      "id": "1n5reF5qaKzfrtoZa4efPAvKxvOht0tI6",
+      "date": "2026-12-04T20:34:46.248Z",
+      "image": "/winners/1n5reF5qaKzfrtoZa4efPAvKxvOht0tI6.jpg",
+      "amount": 100.0,
+      "store": "South Williamsport",
+      "game": "Game Show"
+    },
+    {
       "id": "1bwaWjavLjuO1oMcUGzlWdbe_czfPDkUT",
       "date": "2026-12-04T19:55:46.406Z",
       "image": "/winners/1bwaWjavLjuO1oMcUGzlWdbe_czfPDkUT.jpg",

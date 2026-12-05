@@ -1904,11 +1904,11 @@
     "jackpots": {
       "Powerball": {
         "tier": 0,
-        "amount": 31000000
+        "amount": 95000000
       },
       "Mega Millions": {
-        "tier": 600,
-        "amount": 673000000
+        "tier": 750,
+        "amount": 781000000
       }
     },
     "announced_games": [

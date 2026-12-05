@@ -1,6 +1,54 @@
 {
   "winners": [
     {
+      "id": "1CKtp3ZJUxM4-_en2u92udh79W4-SvIxu",
+      "date": "2026-12-05T05:34:55.048Z",
+      "image": "/winners/1CKtp3ZJUxM4-_en2u92udh79W4-SvIxu.jpg",
+      "amount": 300.0,
+      "store": "South Williamsport",
+      "game": "Payout"
+    },
+    {
+      "id": "1PBEeWFNdb725FTMaomBkFgCepSGiH82J",
+      "date": "2026-12-05T05:34:27.707Z",
+      "image": "/winners/1PBEeWFNdb725FTMaomBkFgCepSGiH82J.jpg",
+      "amount": 250.0,
+      "store": "South Williamsport",
+      "game": "The Game of Life"
+    },
+    {
+      "id": "1tT_g6GK79fln1WinXnU-KmjVMtFAP6l3",
+      "date": "2026-12-05T05:33:50.032Z",
+      "image": "/winners/1tT_g6GK79fln1WinXnU-KmjVMtFAP6l3.jpg",
+      "amount": 100.0,
+      "store": "South Williamsport",
+      "game": "Festive"
+    },
+    {
+      "id": "182TwjwILlJWoq7vgaCd7tV72M58rh-St",
+      "date": "2026-12-05T05:33:18.403Z",
+      "image": "/winners/182TwjwILlJWoq7vgaCd7tV72M58rh-St.jpg",
+      "amount": 300.0,
+      "store": "South Williamsport",
+      "game": "Super Star"
+    },
+    {
+      "id": "1sOfUgBfGHQgsYGZcVZhp5f8RnXMQMzKv",
+      "date": "2026-12-05T05:32:47.313Z",
+      "image": "/winners/1sOfUgBfGHQgsYGZcVZhp5f8RnXMQMzKv.jpg",
+      "amount": 300.0,
+      "store": "South Williamsport",
+      "game": "Million Dollar Win It All"
+    },
+    {
+      "id": "1bpR9hUMm_F85WoHcb21TsvavxeGyBmyy",
+      "date": "2026-12-05T05:32:07.661Z",
+      "image": "/winners/1bpR9hUMm_F85WoHcb21TsvavxeGyBmyy.jpg",
+      "amount": 100.0,
+      "store": "South Williamsport",
+      "game": "Million Dollar Win It All"
+    },
+    {
       "id": "1OxKAdVnMn3kMQgHYF6GAIEDGNirYNezu",
       "date": "2026-12-04T21:35:35.230Z",
       "image": "/winners/1OxKAdVnMn3kMQgHYF6GAIEDGNirYNezu.jpg",

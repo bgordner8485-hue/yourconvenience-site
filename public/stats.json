@@ -1,32 +1,32 @@
 {
- "updated": "2026-12-05T10:21:55+00:00",
+ "updated": "2026-12-05T11:02:28+00:00",
  "source": "portal+photos",
  "since": "2025-10-04",
  "all_time": {
-  "count": 1009,
-  "total": 289579.0,
+  "count": 1015,
+  "total": 290929.0,
   "biggest": 10000.0,
-  "average": 287.0
+  "average": 286.63
  },
  "last_7": {
-  "count": 58,
-  "total": 30030.0,
+  "count": 64,
+  "total": 31380.0,
   "biggest": 10000.0,
-  "average": 517.76
+  "average": 490.31
  },
  "last_30": {
-  "count": 218,
-  "total": 66330.0,
+  "count": 224,
+  "total": 67680.0,
   "biggest": 10000.0,
-  "average": 304.27
+  "average": 302.14
  },
  "last_365": {
-  "count": 1001,
-  "total": 281554.0,
+  "count": 1007,
+  "total": 282904.0,
   "biggest": 10000.0,
-  "average": 281.27
+  "average": 280.94
  },
- "per_week_average": 6303.52,
+ "per_week_average": 6334.41,
  "full_since": "2026-02-02",
  "biggest_win": {
   "date": "2026-12-04",
@@ -52,7 +52,7 @@
   },
   {
    "tier": "$100\u2013$499",
-   "count": 818
+   "count": 824
   },
   {
    "tier": "Under $100",
@@ -87,8 +87,8 @@
   },
   {
    "game": "Festive",
-   "count": 20,
-   "total": 7200.0
+   "count": 21,
+   "total": 7300.0
   },
   {
    "game": "Cash Money",
@@ -132,15 +132,15 @@
   },
   {
    "game": "Million Dollar Win It All",
-   "count": 12,
-   "total": 3400.0
+   "count": 14,
+   "total": 3800.0
   }
  ],
  "by_month": [
   {
    "month": "2026-12",
-   "total": 24030.0,
-   "count": 36
+   "total": 25380.0,
+   "count": 42
   },
   {
    "month": "2026-11",
@@ -216,7 +216,7 @@
   },
   {
    "day": "Saturday",
-   "count": 88
+   "count": 94
   },
   {
    "day": "Sunday",

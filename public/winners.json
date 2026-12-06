@@ -1,6 +1,14 @@
 {
   "winners": [
     {
+      "id": "1ACE86fhg9EElNL8o15sLHptqQZQTyns_",
+      "date": "2026-12-06T17:50:39.647Z",
+      "image": "/winners/1ACE86fhg9EElNL8o15sLHptqQZQTyns_.jpg",
+      "amount": 100.0,
+      "store": "South Williamsport",
+      "game": "Game of Thrones"
+    },
+    {
       "id": "1JTfCeQR8X-w2-IE11HrCETQLxU6SX7CF",
       "date": "2026-12-06T03:17:42.506Z",
       "image": "/winners/1JTfCeQR8X-w2-IE11HrCETQLxU6SX7CF.jpg",

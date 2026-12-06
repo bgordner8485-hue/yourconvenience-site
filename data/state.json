@@ -1910,8 +1910,8 @@
   "alerts": {
     "jackpots": {
       "Powerball": {
-        "tier": 0,
-        "amount": 95000000
+        "tier": 100,
+        "amount": 110000000
       },
       "Mega Millions": {
         "tier": 750,

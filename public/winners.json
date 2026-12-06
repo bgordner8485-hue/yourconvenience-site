@@ -1,6 +1,38 @@
 {
   "winners": [
     {
+      "id": "1JTfCeQR8X-w2-IE11HrCETQLxU6SX7CF",
+      "date": "2026-12-06T03:17:42.506Z",
+      "image": "/winners/1JTfCeQR8X-w2-IE11HrCETQLxU6SX7CF.jpg",
+      "amount": 100.0,
+      "store": "South Williamsport",
+      "game": "Game Show"
+    },
+    {
+      "id": "1V1TKVROi6iAxomWd8KnTPnBc-IavEtTM",
+      "date": "2026-12-06T03:16:57.917Z",
+      "image": "/winners/1V1TKVROi6iAxomWd8KnTPnBc-IavEtTM.jpg",
+      "amount": 150.0,
+      "store": "South Williamsport",
+      "game": "The Game of Life"
+    },
+    {
+      "id": "1Bnqxav83Fg6B_HzvNuT0P8d7EGGGrTWg",
+      "date": "2026-12-06T03:16:18.167Z",
+      "image": "/winners/1Bnqxav83Fg6B_HzvNuT0P8d7EGGGrTWg.jpg",
+      "amount": 100.0,
+      "store": "South Williamsport",
+      "game": "Merry & Bright"
+    },
+    {
+      "id": "1KBibhkDG5s2Wy7eKv-UFbmwk8jKxb18Z",
+      "date": "2026-12-06T03:15:44.340Z",
+      "image": "/winners/1KBibhkDG5s2Wy7eKv-UFbmwk8jKxb18Z.jpg",
+      "amount": 100.0,
+      "store": "South Williamsport",
+      "game": "Snake, Rattle & Roll"
+    },
+    {
       "id": "1IxLao8spiOaT70icnN_y4PWlKEXT_62k",
       "date": "2026-12-05T19:27:54.929Z",
       "image": "/winners/1IxLao8spiOaT70icnN_y4PWlKEXT_62k.jpg",

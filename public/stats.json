@@ -1,32 +1,32 @@
 {
- "updated": "2026-12-06T03:25:53+00:00",
+ "updated": "2026-12-06T03:41:46+00:00",
  "source": "portal+photos",
  "since": "2025-10-04",
  "all_time": {
-  "count": 1018,
-  "total": 292179.0,
+  "count": 1022,
+  "total": 292629.0,
   "biggest": 10000.0,
-  "average": 287.01
+  "average": 286.33
  },
  "last_7": {
-  "count": 53,
-  "total": 28730.0,
+  "count": 57,
+  "total": 29180.0,
   "biggest": 10000.0,
-  "average": 542.08
+  "average": 511.93
  },
  "last_30": {
-  "count": 217,
-  "total": 66980.0,
+  "count": 221,
+  "total": 67430.0,
   "biggest": 10000.0,
-  "average": 308.66
+  "average": 305.11
  },
  "last_365": {
-  "count": 1010,
-  "total": 284154.0,
+  "count": 1014,
+  "total": 284604.0,
   "biggest": 10000.0,
-  "average": 281.34
+  "average": 280.67
  },
- "per_week_average": 6342.27,
+ "per_week_average": 6352.53,
  "full_since": "2026-02-02",
  "biggest_win": {
   "date": "2026-12-04",
@@ -52,7 +52,7 @@
   },
   {
    "tier": "$100\u2013$499",
-   "count": 825
+   "count": 829
   },
   {
    "tier": "Under $100",
@@ -82,8 +82,8 @@
   },
   {
    "game": "Merry & Bright",
-   "count": 39,
-   "total": 10500.0
+   "count": 40,
+   "total": 10600.0
   },
   {
    "game": "Festive",
@@ -106,14 +106,14 @@
    "total": 5000.0
   },
   {
+   "game": "Snake, Rattle & Roll",
+   "count": 19,
+   "total": 4100.0
+  },
+  {
    "game": "PICK 4",
    "count": 6,
    "total": 4050.0
-  },
-  {
-   "game": "Snake, Rattle & Roll",
-   "count": 18,
-   "total": 4000.0
   },
   {
    "game": "SNAKE, RATTLE AND ROLL",
@@ -139,8 +139,8 @@
  "by_month": [
   {
    "month": "2026-12",
-   "total": 26630.0,
-   "count": 45
+   "total": 27080.0,
+   "count": 49
   },
   {
    "month": "2026-11",
@@ -220,7 +220,7 @@
   },
   {
    "day": "Sunday",
-   "count": 125
+   "count": 129
   }
  ],
  "portal_through": "2026-10-27",

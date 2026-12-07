@@ -1,32 +1,32 @@
 {
- "updated": "2026-12-07T17:41:48+00:00",
+ "updated": "2026-12-07T18:03:41+00:00",
  "source": "portal+photos",
  "since": "2025-10-04",
  "all_time": {
-  "count": 1027,
-  "total": 293979.0,
+  "count": 1028,
+  "total": 294879.0,
   "biggest": 10000.0,
-  "average": 286.25
+  "average": 286.85
  },
  "last_7": {
-  "count": 60,
-  "total": 29930.0,
+  "count": 61,
+  "total": 30830.0,
   "biggest": 10000.0,
-  "average": 498.83
+  "average": 505.41
  },
  "last_30": {
-  "count": 208,
-  "total": 63830.0,
+  "count": 209,
+  "total": 64730.0,
   "biggest": 10000.0,
-  "average": 306.88
+  "average": 309.71
  },
  "last_365": {
-  "count": 1019,
-  "total": 285954.0,
+  "count": 1020,
+  "total": 286854.0,
   "biggest": 10000.0,
-  "average": 280.62
+  "average": 281.23
  },
- "per_week_average": 6362.59,
+ "per_week_average": 6383.05,
  "full_since": "2026-02-02",
  "biggest_win": {
   "date": "2026-12-04",
@@ -48,7 +48,7 @@
   },
   {
    "tier": "$500\u2013$999",
-   "count": 138
+   "count": 139
   },
   {
    "tier": "$100\u2013$499",
@@ -91,14 +91,14 @@
    "total": 7550.0
   },
   {
+   "game": "Let It Snow",
+   "count": 17,
+   "total": 7200.0
+  },
+  {
    "game": "Cash Money",
    "count": 30,
    "total": 7150.0
-  },
-  {
-   "game": "Let It Snow",
-   "count": 16,
-   "total": 6300.0
   },
   {
    "game": "JACKPOT",
@@ -139,8 +139,8 @@
  "by_month": [
   {
    "month": "2026-12",
-   "total": 28430.0,
-   "count": 54
+   "total": 29330.0,
+   "count": 55
   },
   {
    "month": "2026-11",
@@ -196,7 +196,7 @@
  "by_weekday": [
   {
    "day": "Monday",
-   "count": 158
+   "count": 159
   },
   {
    "day": "Tuesday",

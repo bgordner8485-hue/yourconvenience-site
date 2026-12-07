@@ -1,32 +1,32 @@
 {
- "updated": "2026-12-07T18:26:11+00:00",
+ "updated": "2026-12-07T18:28:00+00:00",
  "source": "portal+photos",
  "since": "2025-10-04",
  "all_time": {
-  "count": 1028,
-  "total": 294879.0,
+  "count": 1032,
+  "total": 295779.0,
   "biggest": 10000.0,
-  "average": 286.85
+  "average": 286.61
  },
  "last_7": {
-  "count": 61,
-  "total": 30830.0,
+  "count": 65,
+  "total": 31730.0,
   "biggest": 10000.0,
-  "average": 505.41
+  "average": 488.15
  },
  "last_30": {
-  "count": 209,
-  "total": 64730.0,
+  "count": 213,
+  "total": 65630.0,
   "biggest": 10000.0,
-  "average": 309.71
+  "average": 308.12
  },
  "last_365": {
-  "count": 1020,
-  "total": 286854.0,
+  "count": 1024,
+  "total": 287754.0,
   "biggest": 10000.0,
-  "average": 281.23
+  "average": 281.01
  },
- "per_week_average": 6383.05,
+ "per_week_average": 6403.5,
  "full_since": "2026-02-02",
  "biggest_win": {
   "date": "2026-12-04",
@@ -48,11 +48,11 @@
   },
   {
    "tier": "$500\u2013$999",
-   "count": 139
+   "count": 140
   },
   {
    "tier": "$100\u2013$499",
-   "count": 833
+   "count": 836
   },
   {
    "tier": "Under $100",
@@ -87,13 +87,13 @@
   },
   {
    "game": "Festive",
-   "count": 22,
-   "total": 7550.0
+   "count": 23,
+   "total": 7650.0
   },
   {
    "game": "Let It Snow",
-   "count": 17,
-   "total": 7200.0
+   "count": 18,
+   "total": 7300.0
   },
   {
    "game": "Cash Money",
@@ -116,6 +116,11 @@
    "total": 4050.0
   },
   {
+   "game": "Million Dollar Win It All",
+   "count": 15,
+   "total": 4000.0
+  },
+  {
    "game": "SNAKE, RATTLE AND ROLL",
    "count": 4,
    "total": 4000.0
@@ -129,18 +134,13 @@
    "game": "$1,000,000 A YEAR FOR LIFE",
    "count": 4,
    "total": 4000.0
-  },
-  {
-   "game": "Million Dollar Win It All",
-   "count": 14,
-   "total": 3800.0
   }
  ],
  "by_month": [
   {
    "month": "2026-12",
-   "total": 29330.0,
-   "count": 55
+   "total": 30230.0,
+   "count": 59
   },
   {
    "month": "2026-11",
@@ -196,7 +196,7 @@
  "by_weekday": [
   {
    "day": "Monday",
-   "count": 159
+   "count": 163
   },
   {
    "day": "Tuesday",

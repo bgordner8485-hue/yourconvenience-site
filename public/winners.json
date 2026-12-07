@@ -1,6 +1,38 @@
 {
   "winners": [
     {
+      "id": "1wi9HV0OqWiGuvVukbAYgTlXc_BxcrgfZ",
+      "date": "2026-12-07T18:10:53.950Z",
+      "image": "/winners/1wi9HV0OqWiGuvVukbAYgTlXc_BxcrgfZ.jpg",
+      "amount": 500.0,
+      "store": "South Williamsport",
+      "game": "Blowout"
+    },
+    {
+      "id": "1QNwlAeKhWPTWv5xX5_TcxSe1Ufch6ZOr",
+      "date": "2026-12-07T18:09:51.968Z",
+      "image": "/winners/1QNwlAeKhWPTWv5xX5_TcxSe1Ufch6ZOr.jpg",
+      "amount": 200.0,
+      "store": "South Williamsport",
+      "game": "Million Dollar Win It All"
+    },
+    {
+      "id": "1ZPmplDa5Z3QPkrwf_pye7-_ilBDBZWgp",
+      "date": "2026-12-07T18:09:06.576Z",
+      "image": "/winners/1ZPmplDa5Z3QPkrwf_pye7-_ilBDBZWgp.jpg",
+      "amount": 100.0,
+      "store": "South Williamsport",
+      "game": "Festive"
+    },
+    {
+      "id": "1M0opE3qXrhY4QlhUb2tzOkRl7bf8Ib3g",
+      "date": "2026-12-07T18:08:27.649Z",
+      "image": "/winners/1M0opE3qXrhY4QlhUb2tzOkRl7bf8Ib3g.jpg",
+      "amount": 100.0,
+      "store": "South Williamsport",
+      "game": "Let it Snow"
+    },
+    {
       "id": "15xszp-zpIF8Ii_B4UlzRZfuEWFB0IbvI",
       "date": "2026-12-07T17:56:28.068Z",
       "image": "/winners/15xszp-zpIF8Ii_B4UlzRZfuEWFB0IbvI.jpg",

@@ -1,32 +1,32 @@
 {
- "updated": "2026-12-08T20:22:55+00:00",
+ "updated": "2026-12-08T20:27:55+00:00",
  "source": "portal+photos",
  "since": "2025-10-04",
  "all_time": {
-  "count": 1044,
-  "total": 297979.0,
+  "count": 1047,
+  "total": 298479.0,
   "biggest": 10000.0,
-  "average": 285.42
+  "average": 285.08
  },
  "last_7": {
-  "count": 71,
-  "total": 32430.0,
+  "count": 74,
+  "total": 32930.0,
   "biggest": 10000.0,
-  "average": 456.76
+  "average": 445.0
  },
  "last_30": {
-  "count": 225,
-  "total": 67830.0,
+  "count": 228,
+  "total": 68330.0,
   "biggest": 10000.0,
-  "average": 301.47
+  "average": 299.69
  },
  "last_365": {
-  "count": 1036,
-  "total": 289954.0,
+  "count": 1039,
+  "total": 290454.0,
   "biggest": 10000.0,
-  "average": 279.88
+  "average": 279.55
  },
- "per_week_average": 6432.61,
+ "per_week_average": 6443.94,
  "full_since": "2026-02-02",
  "biggest_win": {
   "date": "2026-12-04",
@@ -52,7 +52,7 @@
   },
   {
    "tier": "$100\u2013$499",
-   "count": 847
+   "count": 850
   },
   {
    "tier": "Under $100",
@@ -71,14 +71,14 @@
    "total": 39050.0
   },
   {
+   "game": "North Pole Payout",
+   "count": 12,
+   "total": 12600.0
+  },
+  {
    "game": "Pick 4 Evening",
    "count": 5,
    "total": 12500.0
-  },
-  {
-   "game": "North Pole Payout",
-   "count": 11,
-   "total": 12350.0
   },
   {
    "game": "Merry & Bright",
@@ -106,14 +106,14 @@
    "total": 5000.0
   },
   {
-   "game": "Million Dollar Win It All",
-   "count": 17,
+   "game": "Snake, Rattle & Roll",
+   "count": 20,
    "total": 4200.0
   },
   {
-   "game": "Snake, Rattle & Roll",
-   "count": 19,
-   "total": 4100.0
+   "game": "Million Dollar Win It All",
+   "count": 17,
+   "total": 4200.0
   },
   {
    "game": "PICK 4",
@@ -139,8 +139,8 @@
  "by_month": [
   {
    "month": "2026-12",
-   "total": 32430.0,
-   "count": 71
+   "total": 32930.0,
+   "count": 74
   },
   {
    "month": "2026-11",
@@ -200,7 +200,7 @@
   },
   {
    "day": "Tuesday",
-   "count": 156
+   "count": 159
   },
   {
    "day": "Wednesday",

@@ -1,32 +1,32 @@
 {
- "updated": "2026-12-09T01:22:05+00:00",
+ "updated": "2026-12-09T01:42:12+00:00",
  "source": "portal+photos",
  "since": "2025-10-04",
  "all_time": {
-  "count": 1047,
-  "total": 298479.0,
+  "count": 1048,
+  "total": 300979.0,
   "biggest": 10000.0,
-  "average": 285.08
+  "average": 287.19
  },
  "last_7": {
-  "count": 61,
-  "total": 24630.0,
+  "count": 62,
+  "total": 27130.0,
   "biggest": 10000.0,
-  "average": 403.77
+  "average": 437.58
  },
  "last_30": {
-  "count": 207,
-  "total": 63780.0,
+  "count": 208,
+  "total": 66280.0,
   "biggest": 10000.0,
-  "average": 308.12
+  "average": 318.65
  },
  "last_365": {
-  "count": 1039,
-  "total": 290454.0,
+  "count": 1040,
+  "total": 292954.0,
   "biggest": 10000.0,
-  "average": 279.55
+  "average": 281.69
  },
- "per_week_average": 6423.15,
+ "per_week_average": 6479.61,
  "full_since": "2026-02-02",
  "biggest_win": {
   "date": "2026-12-04",
@@ -44,7 +44,7 @@
   },
   {
    "tier": "$1,000\u2013$9,999",
-   "count": 55
+   "count": 56
   },
   {
    "tier": "$500\u2013$999",
@@ -101,6 +101,11 @@
    "total": 7250.0
   },
   {
+   "game": "PICK 4",
+   "count": 7,
+   "total": 6550.0
+  },
+  {
    "game": "JACKPOT",
    "count": 5,
    "total": 5000.0
@@ -114,11 +119,6 @@
    "game": "Million Dollar Win It All",
    "count": 17,
    "total": 4200.0
-  },
-  {
-   "game": "PICK 4",
-   "count": 6,
-   "total": 4050.0
   },
   {
    "game": "SNAKE, RATTLE AND ROLL",
@@ -139,8 +139,8 @@
  "by_month": [
   {
    "month": "2026-12",
-   "total": 32930.0,
-   "count": 74
+   "total": 35430.0,
+   "count": 75
   },
   {
    "month": "2026-11",
@@ -204,7 +204,7 @@
   },
   {
    "day": "Wednesday",
-   "count": 139
+   "count": 140
   },
   {
    "day": "Thursday",

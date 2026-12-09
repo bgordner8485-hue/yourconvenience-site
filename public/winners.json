@@ -1,6 +1,22 @@
 {
   "winners": [
     {
+      "id": "1_FXD5cNXi-D7asbXYoxjtzFfeyb4Y6KN",
+      "date": "2026-12-09T15:28:59.121Z",
+      "image": "/winners/1_FXD5cNXi-D7asbXYoxjtzFfeyb4Y6KN.jpg",
+      "amount": 900.0,
+      "store": "South Williamsport",
+      "game": "Let it Snow"
+    },
+    {
+      "id": "1q6XIfBnLku5aRtZ7-sVJW1Qs6L0AaKI_",
+      "date": "2026-12-09T15:28:13.481Z",
+      "image": "/winners/1q6XIfBnLku5aRtZ7-sVJW1Qs6L0AaKI_.jpg",
+      "amount": 100.0,
+      "store": "South Williamsport",
+      "game": "Merry & Bright"
+    },
+    {
       "id": "1aNqFw-FwM5_eTPOQMjixtx3e1x_n2GFB",
       "date": "2026-12-09T14:12:09.469Z",
       "image": "/winners/1aNqFw-FwM5_eTPOQMjixtx3e1x_n2GFB.jpg",

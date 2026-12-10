@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T17:25:55+00:00",
+ "updated": "2026-12-10T18:30:03+00:00",
  "games": [
   {
    "number": "1814",
@@ -32,6 +32,40 @@
     {
      "prize": "$25",
      "left": "19,787"
+    }
+   ]
+  },
+  {
+   "number": "1813",
+   "name": "Minty Multiplier Second-Chance Eligible",
+   "price": "$2",
+   "new": true,
+   "top_prize": "$12,000",
+   "top_prize_left": "10",
+   "prizes": [
+    {
+     "prize": "$12,000",
+     "left": "10"
+    },
+    {
+     "prize": "$1,000",
+     "left": "40"
+    },
+    {
+     "prize": "$500",
+     "left": "156"
+    },
+    {
+     "prize": "$100",
+     "left": "1,189"
+    },
+    {
+     "prize": "$50",
+     "left": "3,222"
+    },
+    {
+     "prize": "$40",
+     "left": "4,068"
     }
    ]
   },

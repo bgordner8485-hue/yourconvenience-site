@@ -1948,12 +1948,12 @@
   "alerts": {
     "jackpots": {
       "Powerball": {
-        "tier": 100,
-        "amount": 110000000
+        "tier": 0,
+        "amount": 20000000
       },
       "Mega Millions": {
-        "tier": 750,
-        "amount": 781000000
+        "tier": 0,
+        "amount": 50000000
       }
     },
     "announced_games": [
@@ -1964,6 +1964,7 @@
       "1810",
       "1811",
       "1812",
+      "1813",
       "1814"
     ]
   }

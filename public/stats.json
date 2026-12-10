@@ -1,32 +1,32 @@
 {
- "updated": "2026-12-10T14:27:28+00:00",
+ "updated": "2026-12-10T14:44:09+00:00",
  "source": "portal+photos",
  "since": "2025-10-04",
  "all_time": {
-  "count": 1058,
-  "total": 303779.0,
+  "count": 1059,
+  "total": 308779.0,
   "biggest": 10000.0,
-  "average": 287.13
+  "average": 291.58
  },
  "last_7": {
-  "count": 66,
-  "total": 28330.0,
+  "count": 67,
+  "total": 33330.0,
   "biggest": 10000.0,
-  "average": 429.24
+  "average": 497.46
  },
  "last_30": {
-  "count": 216,
-  "total": 68430.0,
+  "count": 217,
+  "total": 73430.0,
   "biggest": 10000.0,
-  "average": 316.81
+  "average": 338.39
  },
  "last_365": {
-  "count": 1050,
-  "total": 295754.0,
+  "count": 1051,
+  "total": 300754.0,
   "biggest": 10000.0,
-  "average": 281.67
+  "average": 286.16
  },
- "per_week_average": 6521.79,
+ "per_week_average": 6634.33,
  "full_since": "2026-02-02",
  "biggest_win": {
   "date": "2026-12-04",
@@ -44,7 +44,7 @@
   },
   {
    "tier": "$1,000\u2013$9,999",
-   "count": 56
+   "count": 57
   },
   {
    "tier": "$500\u2013$999",
@@ -106,6 +106,11 @@
    "total": 6550.0
   },
   {
+   "game": "Code Word Crossword",
+   "count": 5,
+   "total": 5850.0
+  },
+  {
    "game": "JACKPOT",
    "count": 5,
    "total": 5000.0
@@ -129,18 +134,13 @@
    "game": "MILLIONAIRE LOADING",
    "count": 4,
    "total": 4000.0
-  },
-  {
-   "game": "$1,000,000 A YEAR FOR LIFE",
-   "count": 4,
-   "total": 4000.0
   }
  ],
  "by_month": [
   {
    "month": "2026-12",
-   "total": 38230.0,
-   "count": 85
+   "total": 43230.0,
+   "count": 86
   },
   {
    "month": "2026-11",
@@ -208,7 +208,7 @@
   },
   {
    "day": "Thursday",
-   "count": 132
+   "count": 133
   },
   {
    "day": "Friday",

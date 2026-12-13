@@ -1,6 +1,102 @@
 {
   "winners": [
     {
+      "id": "1JJnWG4YrSKLtWtd393IOJ1fjwyE1hW8r",
+      "date": "2026-12-13T01:08:18.333Z",
+      "image": "/winners/1JJnWG4YrSKLtWtd393IOJ1fjwyE1hW8r.jpg",
+      "amount": 100.0,
+      "store": "South Williamsport",
+      "game": "Cash Money"
+    },
+    {
+      "id": "1qv1YRqqwwr5YmfRPZAIebK-xkp1OoqDm",
+      "date": "2026-12-13T01:01:50.190Z",
+      "image": "/winners/1qv1YRqqwwr5YmfRPZAIebK-xkp1OoqDm.jpg",
+      "amount": 100.0,
+      "store": "South Williamsport",
+      "game": "Cash Money"
+    },
+    {
+      "id": "18jUE8-ursqjVSh9GgPz9fIdQVCp6rgRy",
+      "date": "2026-12-13T00:59:04.502Z",
+      "image": "/winners/18jUE8-ursqjVSh9GgPz9fIdQVCp6rgRy.jpg",
+      "amount": 100.0,
+      "store": "South Williamsport",
+      "game": "Festive"
+    },
+    {
+      "id": "1qK9o8jMt9jpNB8fRTI-yVMiAno9iMwhY",
+      "date": "2026-12-13T00:49:22.079Z",
+      "image": "/winners/1qK9o8jMt9jpNB8fRTI-yVMiAno9iMwhY.jpg",
+      "amount": 100.0,
+      "store": "South Williamsport",
+      "game": "Crossword Deluxe"
+    },
+    {
+      "id": "1v3yitjoPbCFPjsI8cRFLFFiibYZk-7fP",
+      "date": "2026-12-13T00:44:40.373Z",
+      "image": "/winners/1v3yitjoPbCFPjsI8cRFLFFiibYZk-7fP.jpg",
+      "amount": 150.0,
+      "store": "South Williamsport",
+      "game": "Super Star"
+    },
+    {
+      "id": "1Ja7ikKccQ0Q8R-hjgpJuNCszk7iTwNZt",
+      "date": "2026-12-13T00:44:05.259Z",
+      "image": "/winners/1Ja7ikKccQ0Q8R-hjgpJuNCszk7iTwNZt.jpg",
+      "amount": 100.0,
+      "store": "South Williamsport",
+      "game": "Festive"
+    },
+    {
+      "id": "1maFo8LuFRWktHnsZ-yR0OhZxJ_9BiFWg",
+      "date": "2026-12-13T00:42:59.560Z",
+      "image": "/winners/1maFo8LuFRWktHnsZ-yR0OhZxJ_9BiFWg.jpg",
+      "amount": 150.0,
+      "store": "South Williamsport",
+      "game": "North Pole Payout"
+    },
+    {
+      "id": "1RE6LkY9Q7DjjP_kIy3ANWg3Htf7NH4wd",
+      "date": "2026-12-13T00:39:52.699Z",
+      "image": "/winners/1RE6LkY9Q7DjjP_kIy3ANWg3Htf7NH4wd.jpg",
+      "amount": 100.0,
+      "store": "South Williamsport",
+      "game": "Let it Snow"
+    },
+    {
+      "id": "1wfZejoGloOJTEyf9gnB57RYPLcGs41Mr",
+      "date": "2026-12-13T00:39:11.746Z",
+      "image": "/winners/1wfZejoGloOJTEyf9gnB57RYPLcGs41Mr.jpg",
+      "amount": 100.0,
+      "store": "South Williamsport",
+      "game": "Fever Doubler"
+    },
+    {
+      "id": "10cq88Cjxj5TKkOsugrPDGolFm3fEH48e",
+      "date": "2026-12-13T00:38:03.623Z",
+      "image": "/winners/10cq88Cjxj5TKkOsugrPDGolFm3fEH48e.jpg",
+      "amount": 150.0,
+      "store": "South Williamsport",
+      "game": "Cash Money"
+    },
+    {
+      "id": "16XPwR7gcXxtlSqaqSjoGhyLFYma5Ka9p",
+      "date": "2026-12-13T00:37:04.560Z",
+      "image": "/winners/16XPwR7gcXxtlSqaqSjoGhyLFYma5Ka9p.jpg",
+      "amount": 250.0,
+      "store": "South Williamsport",
+      "game": "The Game of Life"
+    },
+    {
+      "id": "1RwS4ULcFtZMGvIrf_It4R3C6CvP_PJwV",
+      "date": "2026-12-13T00:36:01.151Z",
+      "image": "/winners/1RwS4ULcFtZMGvIrf_It4R3C6CvP_PJwV.jpg",
+      "amount": 150.0,
+      "store": "South Williamsport",
+      "game": "The Game of Life"
+    },
+    {
       "id": "1KupkBSVKb_AW3kgh6bNCbf97EahRu129",
       "date": "2026-12-11T18:51:42.192Z",
       "image": "/winners/1KupkBSVKb_AW3kgh6bNCbf97EahRu129.jpg",

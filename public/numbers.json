@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T03:31:16+00:00",
+ "updated": "2026-12-13T04:28:26+00:00",
  "draws": [
   {
    "game": "Treasure Hunt",
@@ -15,6 +15,21 @@
    ],
    "next_jackpot": "$12,000",
    "next_draw": "12/13/2026"
+  },
+  {
+   "game": "Powerball",
+   "slug": "powerball",
+   "date": "12/12/2026",
+   "draw": "",
+   "numbers": [
+    "19",
+    "33",
+    "51",
+    "54",
+    "55"
+   ],
+   "powerball": "25",
+   "power_play": "2"
   },
   {
    "game": "PICK 5",
@@ -115,6 +130,20 @@
     "1"
    ],
    "wild_ball": "4"
+  },
+  {
+   "game": "Millionaire for Life",
+   "slug": "millionaire-for-life",
+   "date": "12/12/2026",
+   "draw": "",
+   "numbers": [
+    "12",
+    "26",
+    "46",
+    "50",
+    "52"
+   ],
+   "bonus": "3"
   },
   {
    "game": "Match 6",

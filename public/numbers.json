@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T04:28:26+00:00",
+ "updated": "2026-12-13T05:25:25+00:00",
  "draws": [
   {
    "game": "Treasure Hunt",
@@ -29,7 +29,9 @@
     "55"
    ],
    "powerball": "25",
-   "power_play": "2"
+   "power_play": "2",
+   "next_jackpot": "$29,000,000",
+   "next_draw": "12/14/2026"
   },
   {
    "game": "PICK 5",

@@ -1,32 +1,32 @@
 {
- "updated": "2026-12-13T17:41:48+00:00",
+ "updated": "2026-12-13T18:04:12+00:00",
  "source": "portal+photos",
  "since": "2025-10-04",
  "all_time": {
-  "count": 1077,
-  "total": 314379.0,
+  "count": 1078,
+  "total": 314479.0,
   "biggest": 10000.0,
-  "average": 291.9
+  "average": 291.72
  },
  "last_7": {
-  "count": 59,
-  "total": 22200.0,
+  "count": 60,
+  "total": 22300.0,
   "biggest": 5000.0,
-  "average": 376.27
+  "average": 371.67
  },
  "last_30": {
-  "count": 217,
-  "total": 71280.0,
+  "count": 218,
+  "total": 71380.0,
   "biggest": 10000.0,
-  "average": 328.48
+  "average": 327.43
  },
  "last_365": {
-  "count": 1068,
-  "total": 305354.0,
+  "count": 1069,
+  "total": 305454.0,
   "biggest": 10000.0,
-  "average": 285.91
+  "average": 285.74
  },
- "per_week_average": 6695.79,
+ "per_week_average": 6698.02,
  "full_since": "2026-02-02",
  "biggest_win": {
   "date": "2026-12-04",
@@ -52,7 +52,7 @@
   },
   {
    "tier": "$100\u2013$499",
-   "count": 874
+   "count": 875
   },
   {
    "tier": "Under $100",
@@ -87,8 +87,8 @@
   },
   {
    "game": "Let It Snow",
-   "count": 22,
-   "total": 8600.0
+   "count": 23,
+   "total": 8700.0
   },
   {
    "game": "Festive",
@@ -139,8 +139,8 @@
  "by_month": [
   {
    "month": "2026-12",
-   "total": 48830.0,
-   "count": 104
+   "total": 48930.0,
+   "count": 105
   },
   {
    "month": "2026-11",
@@ -220,7 +220,7 @@
   },
   {
    "day": "Sunday",
-   "count": 143
+   "count": 144
   }
  ],
  "portal_through": "2026-10-27",

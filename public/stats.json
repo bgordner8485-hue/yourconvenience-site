@@ -1,32 +1,32 @@
 {
- "updated": "2026-12-14T14:29:41+00:00",
+ "updated": "2026-12-14T14:44:36+00:00",
  "source": "portal+photos",
  "since": "2025-10-04",
  "all_time": {
-  "count": 1080,
-  "total": 314779.0,
+  "count": 1082,
+  "total": 315129.0,
   "biggest": 10000.0,
-  "average": 291.46
+  "average": 291.25
  },
  "last_7": {
-  "count": 56,
-  "total": 21950.0,
+  "count": 58,
+  "total": 22300.0,
   "biggest": 5000.0,
-  "average": 391.96
+  "average": 384.48
  },
  "last_30": {
-  "count": 216,
-  "total": 70830.0,
+  "count": 218,
+  "total": 71180.0,
   "biggest": 10000.0,
-  "average": 327.92
+  "average": 326.51
  },
  "last_365": {
-  "count": 1071,
-  "total": 305754.0,
+  "count": 1073,
+  "total": 306104.0,
   "biggest": 10000.0,
-  "average": 285.48
+  "average": 285.28
  },
- "per_week_average": 6683.42,
+ "per_week_average": 6691.2,
  "full_since": "2026-02-02",
  "biggest_win": {
   "date": "2026-12-04",
@@ -52,7 +52,7 @@
   },
   {
    "tier": "$100\u2013$499",
-   "count": 877
+   "count": 879
   },
   {
    "tier": "Under $100",
@@ -82,8 +82,8 @@
   },
   {
    "game": "Merry & Bright",
-   "count": 46,
-   "total": 11700.0
+   "count": 47,
+   "total": 11800.0
   },
   {
    "game": "Let It Snow",
@@ -139,8 +139,8 @@
  "by_month": [
   {
    "month": "2026-12",
-   "total": 49230.0,
-   "count": 107
+   "total": 49580.0,
+   "count": 109
   },
   {
    "month": "2026-11",
@@ -196,7 +196,7 @@
  "by_weekday": [
   {
    "day": "Monday",
-   "count": 173
+   "count": 175
   },
   {
    "day": "Tuesday",

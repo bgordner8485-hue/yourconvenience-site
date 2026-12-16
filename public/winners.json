@@ -1,6 +1,62 @@
 {
   "winners": [
     {
+      "id": "1SSCqqqMZJ6UflOmSfmfCcBjqHqUu-CO7",
+      "date": "2026-12-16T16:59:06.801Z",
+      "image": "/winners/1SSCqqqMZJ6UflOmSfmfCcBjqHqUu-CO7.jpg",
+      "amount": 250.0,
+      "store": "South Williamsport",
+      "game": "Candy Coated Cash"
+    },
+    {
+      "id": "1xgdXseNCT5HH8hNWCmiQ3g4gS_WgzZxo",
+      "date": "2026-12-16T16:58:44.015Z",
+      "image": "/winners/1xgdXseNCT5HH8hNWCmiQ3g4gS_WgzZxo.jpg",
+      "amount": 100.0,
+      "store": "South Williamsport",
+      "game": "Merry & Bright"
+    },
+    {
+      "id": "1OyzKPSnBy26BW1avUigV83HSnc2E-sRJ",
+      "date": "2026-12-16T16:57:19.256Z",
+      "image": "/winners/1OyzKPSnBy26BW1avUigV83HSnc2E-sRJ.jpg",
+      "amount": 100.0,
+      "store": "South Williamsport",
+      "game": "Merry & Bright"
+    },
+    {
+      "id": "17C-CQXAsuFgKKj7CTTE7LkFagZ7hmygX",
+      "date": "2026-12-16T16:55:38.199Z",
+      "image": "/winners/17C-CQXAsuFgKKj7CTTE7LkFagZ7hmygX.jpg",
+      "amount": 100.0,
+      "store": "South Williamsport",
+      "game": "Game Show"
+    },
+    {
+      "id": "1GLoeMaXZIy8-aFzNjk_gA6xyevl0Jzi7",
+      "date": "2026-12-16T16:55:20.338Z",
+      "image": "/winners/1GLoeMaXZIy8-aFzNjk_gA6xyevl0Jzi7.jpg",
+      "amount": 600.0,
+      "store": "South Williamsport",
+      "game": "Super Star"
+    },
+    {
+      "id": "1dubpqyoOOdd7NGeSOMpYFu8BW-CmTcN9",
+      "date": "2026-12-16T16:54:48.681Z",
+      "image": "/winners/1dubpqyoOOdd7NGeSOMpYFu8BW-CmTcN9.jpg",
+      "amount": 250.0,
+      "store": "South Williamsport",
+      "game": "Festive"
+    },
+    {
+      "id": "1rW_pJXyifWOBaTv8SRb4tmFGrI2WS2wM",
+      "date": "2026-12-16T16:54:31.559Z",
+      "image": "/winners/1rW_pJXyifWOBaTv8SRb4tmFGrI2WS2wM.jpg",
+      "amount": 150.0,
+      "store": "South Williamsport",
+      "game": "North Pole Payout"
+    },
+    {
       "id": "1qkyDCxVogCcG7XE_vJ-ifZ7UDMPAM0eQ",
       "date": "2026-12-15T18:30:12.595Z",
       "image": "/winners/1qkyDCxVogCcG7XE_vJ-ifZ7UDMPAM0eQ.jpg",

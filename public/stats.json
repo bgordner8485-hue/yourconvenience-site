@@ -1,32 +1,32 @@
 {
- "updated": "2026-12-17T15:41:58+00:00",
+ "updated": "2026-12-17T16:03:22+00:00",
  "source": "portal+photos",
  "since": "2025-10-04",
  "all_time": {
-  "count": 1103,
-  "total": 325544.0,
+  "count": 1104,
+  "total": 325644.0,
   "biggest": 10000.0,
-  "average": 295.14
+  "average": 294.97
  },
  "last_7": {
-  "count": 47,
-  "total": 22265.0,
+  "count": 48,
+  "total": 22365.0,
   "biggest": 5000.0,
-  "average": 473.72
+  "average": 465.94
  },
  "last_30": {
-  "count": 225,
-  "total": 78795.0,
+  "count": 226,
+  "total": 78895.0,
   "biggest": 10000.0,
-  "average": 350.2
+  "average": 349.09
  },
  "last_365": {
-  "count": 1094,
-  "total": 316519.0,
+  "count": 1095,
+  "total": 316619.0,
   "biggest": 10000.0,
-  "average": 289.32
+  "average": 289.15
  },
- "per_week_average": 6857.34,
+ "per_week_average": 6859.54,
  "full_since": "2026-02-02",
  "biggest_win": {
   "date": "2026-12-04",
@@ -52,7 +52,7 @@
   },
   {
    "tier": "$100\u2013$499",
-   "count": 895
+   "count": 896
   },
   {
    "tier": "Under $100",
@@ -117,8 +117,8 @@
   },
   {
    "game": "Million Dollar Win It All",
-   "count": 18,
-   "total": 4700.0
+   "count": 19,
+   "total": 4800.0
   },
   {
    "game": "Snake, Rattle & Roll",
@@ -139,8 +139,8 @@
  "by_month": [
   {
    "month": "2026-12",
-   "total": 59995.0,
-   "count": 130
+   "total": 60095.0,
+   "count": 131
   },
   {
    "month": "2026-11",
@@ -208,7 +208,7 @@
   },
   {
    "day": "Thursday",
-   "count": 137
+   "count": 138
   },
   {
    "day": "Friday",

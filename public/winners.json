@@ -1,6 +1,62 @@
 {
   "winners": [
     {
+      "id": "1J3GRcMbJqRYSivCl1XAzLez0gws0Pw-_",
+      "date": "2026-12-17T22:37:01.177Z",
+      "image": "/winners/1J3GRcMbJqRYSivCl1XAzLez0gws0Pw-_.jpg",
+      "amount": 100.0,
+      "store": "South Williamsport",
+      "game": "Let it Snow"
+    },
+    {
+      "id": "1Th5aJWMDtLzPvdx8X8eYmxIfawXqAAI2",
+      "date": "2026-12-17T22:36:06.685Z",
+      "image": "/winners/1Th5aJWMDtLzPvdx8X8eYmxIfawXqAAI2.jpg",
+      "amount": 100.0,
+      "store": "South Williamsport",
+      "game": "Snake, Rattle & Roll"
+    },
+    {
+      "id": "1r7JBnoDtco6L4-scqXrFpN6xYQk611UV",
+      "date": "2026-12-17T22:30:33.782Z",
+      "image": "/winners/1r7JBnoDtco6L4-scqXrFpN6xYQk611UV.jpg",
+      "amount": 150.0,
+      "store": "South Williamsport",
+      "game": "Triple Red 777"
+    },
+    {
+      "id": "1cSieGls--pMwzVR9OWWkBbD1MnbIzsUi",
+      "date": "2026-12-17T22:29:03.070Z",
+      "image": "/winners/1cSieGls--pMwzVR9OWWkBbD1MnbIzsUi.jpg",
+      "amount": 600.0,
+      "store": "South Williamsport",
+      "game": "Payout"
+    },
+    {
+      "id": "15T3hDyrBtnMg2PiduknfYBTK7F88O8tf",
+      "date": "2026-12-17T22:28:08.122Z",
+      "image": "/winners/15T3hDyrBtnMg2PiduknfYBTK7F88O8tf.jpg",
+      "amount": 100.0,
+      "store": "South Williamsport",
+      "game": "Game Show"
+    },
+    {
+      "id": "1rihZrhUuBxfBLksOlWtvrWkZQvEsRAaV",
+      "date": "2026-12-17T22:27:27.833Z",
+      "image": "/winners/1rihZrhUuBxfBLksOlWtvrWkZQvEsRAaV.jpg",
+      "amount": 100.0,
+      "store": "South Williamsport",
+      "game": "Game Show"
+    },
+    {
+      "id": "1bK3G4Ej_43vB-fCSIYvsZIc3flw79S3B",
+      "date": "2026-12-17T22:26:36.329Z",
+      "image": "/winners/1bK3G4Ej_43vB-fCSIYvsZIc3flw79S3B.jpg",
+      "amount": 300.0,
+      "store": "South Williamsport",
+      "game": "Super Star"
+    },
+    {
       "id": "1lr8BJOcbwyySAX0Aqi9ePdkIiDpS2xaJ",
       "date": "2026-12-17T15:57:41.845Z",
       "image": "/winners/1lr8BJOcbwyySAX0Aqi9ePdkIiDpS2xaJ.jpg",

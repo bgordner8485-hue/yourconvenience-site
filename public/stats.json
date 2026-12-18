@@ -1,32 +1,32 @@
 {
- "updated": "2026-12-18T01:24:14+00:00",
+ "updated": "2026-12-18T01:42:16+00:00",
  "source": "portal+photos",
  "since": "2025-10-04",
  "all_time": {
-  "count": 1115,
-  "total": 328344.0,
+  "count": 1117,
+  "total": 328744.0,
   "biggest": 10000.0,
-  "average": 294.48
+  "average": 294.31
  },
  "last_7": {
-  "count": 55,
-  "total": 19465.0,
+  "count": 57,
+  "total": 19865.0,
   "biggest": 3000.0,
-  "average": 353.91
+  "average": 348.51
  },
  "last_30": {
-  "count": 225,
-  "total": 79795.0,
+  "count": 227,
+  "total": 80195.0,
   "biggest": 10000.0,
-  "average": 354.64
+  "average": 353.28
  },
  "last_365": {
-  "count": 1106,
-  "total": 319319.0,
+  "count": 1108,
+  "total": 319719.0,
   "biggest": 10000.0,
-  "average": 288.72
+  "average": 288.56
  },
- "per_week_average": 6897.28,
+ "per_week_average": 6906.06,
  "full_since": "2026-02-02",
  "biggest_win": {
   "date": "2026-12-04",
@@ -52,7 +52,7 @@
   },
   {
    "tier": "$100\u2013$499",
-   "count": 904
+   "count": 906
   },
   {
    "tier": "Under $100",
@@ -102,8 +102,8 @@
   },
   {
    "game": "Cash Money",
-   "count": 35,
-   "total": 7750.0
+   "count": 37,
+   "total": 8150.0
   },
   {
    "game": "Code Word Crossword",
@@ -139,8 +139,8 @@
  "by_month": [
   {
    "month": "2026-12",
-   "total": 62795.0,
-   "count": 142
+   "total": 63195.0,
+   "count": 144
   },
   {
    "month": "2026-11",
@@ -212,7 +212,7 @@
   },
   {
    "day": "Friday",
-   "count": 227
+   "count": 229
   },
   {
    "day": "Saturday",

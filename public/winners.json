@@ -1,6 +1,30 @@
 {
   "winners": [
     {
+      "id": "1A6kcXzRCOL97ZtW48jpEUKZWH6_yBXph",
+      "date": "2026-12-18T20:02:21.056Z",
+      "image": "/winners/1A6kcXzRCOL97ZtW48jpEUKZWH6_yBXph.jpg",
+      "amount": 100.0,
+      "store": "South Williamsport",
+      "game": "Crossword Deluxe"
+    },
+    {
+      "id": "1QoV5u4FzLNCZjt5y2Y4UTWNUdWU3L7kZ",
+      "date": "2026-12-18T19:48:33.854Z",
+      "image": "/winners/1QoV5u4FzLNCZjt5y2Y4UTWNUdWU3L7kZ.jpg",
+      "amount": 150.0,
+      "store": "South Williamsport",
+      "game": "North Pole Payout"
+    },
+    {
+      "id": "11ehjwKfTEHN5Zawg9DqHUsSoWxWwZ4YJ",
+      "date": "2026-12-18T19:48:15.996Z",
+      "image": "/winners/11ehjwKfTEHN5Zawg9DqHUsSoWxWwZ4YJ.jpg",
+      "amount": 100.0,
+      "store": "South Williamsport",
+      "game": "Festive"
+    },
+    {
       "id": "1mzMJ5Q0ukdXxnik6FhxULsHiqF7_ZqKd",
       "date": "2026-12-18T13:08:11.816Z",
       "image": "/winners/1mzMJ5Q0ukdXxnik6FhxULsHiqF7_ZqKd.jpg",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T04:23:04+00:00",
+ "updated": "2026-12-19T05:22:30+00:00",
  "draws": [
   {
    "game": "Treasure Hunt",
@@ -115,6 +115,20 @@
     "3"
    ],
    "wild_ball": "6"
+  },
+  {
+   "game": "Millionaire for Life",
+   "slug": "millionaire-for-life",
+   "date": "12/18/2026",
+   "draw": "",
+   "numbers": [
+    "10",
+    "11",
+    "27",
+    "28",
+    "51"
+   ],
+   "bonus": "1"
   },
   {
    "game": "Mega Millions",

@@ -1,6 +1,22 @@
 {
   "winners": [
     {
+      "id": "1-nO9dhzhdgvEKObBoYRZQzDh_m8yNHuv",
+      "date": "2026-12-19T02:09:17.773Z",
+      "image": "/winners/1-nO9dhzhdgvEKObBoYRZQzDh_m8yNHuv.jpg",
+      "amount": 100.0,
+      "store": "South Williamsport",
+      "game": "Festive"
+    },
+    {
+      "id": "15XnRMOwj67ohU8MCV6dnHbrj67aCTJH7",
+      "date": "2026-12-19T02:08:44.360Z",
+      "image": "/winners/15XnRMOwj67ohU8MCV6dnHbrj67aCTJH7.jpg",
+      "amount": 500.0,
+      "store": "South Williamsport",
+      "game": "Fast Play Cash Comet"
+    },
+    {
       "id": "1A6kcXzRCOL97ZtW48jpEUKZWH6_yBXph",
       "date": "2026-12-18T20:02:21.056Z",
       "image": "/winners/1A6kcXzRCOL97ZtW48jpEUKZWH6_yBXph.jpg",

@@ -1,32 +1,32 @@
 {
- "updated": "2026-12-21T18:23:58+00:00",
+ "updated": "2026-12-21T18:25:50+00:00",
  "source": "portal+photos",
  "since": "2025-10-04",
  "all_time": {
-  "count": 1131,
-  "total": 333544.0,
+  "count": 1132,
+  "total": 333794.0,
   "biggest": 10000.0,
-  "average": 294.91
+  "average": 294.87
  },
  "last_7": {
-  "count": 53,
-  "total": 19065.0,
+  "count": 54,
+  "total": 19315.0,
   "biggest": 2500.0,
-  "average": 359.72
+  "average": 357.69
  },
  "last_30": {
-  "count": 232,
-  "total": 82495.0,
+  "count": 233,
+  "total": 82745.0,
   "biggest": 10000.0,
-  "average": 355.58
+  "average": 355.13
  },
  "last_365": {
-  "count": 1122,
-  "total": 324519.0,
+  "count": 1123,
+  "total": 324769.0,
   "biggest": 10000.0,
-  "average": 289.23
+  "average": 289.2
  },
- "per_week_average": 6946.07,
+ "per_week_average": 6951.5,
  "full_since": "2026-02-02",
  "biggest_win": {
   "date": "2026-12-04",
@@ -52,7 +52,7 @@
   },
   {
    "tier": "$100\u2013$499",
-   "count": 917
+   "count": 918
   },
   {
    "tier": "Under $100",
@@ -97,8 +97,8 @@
   },
   {
    "game": "Festive",
-   "count": 32,
-   "total": 8700.0
+   "count": 33,
+   "total": 8950.0
   },
   {
    "game": "Cash Money",
@@ -139,8 +139,8 @@
  "by_month": [
   {
    "month": "2026-12",
-   "total": 67995.0,
-   "count": 158
+   "total": 68245.0,
+   "count": 159
   },
   {
    "month": "2026-11",
@@ -196,7 +196,7 @@
  "by_weekday": [
   {
    "day": "Monday",
-   "count": 180
+   "count": 181
   },
   {
    "day": "Tuesday",

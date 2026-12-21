@@ -1,32 +1,32 @@
 {
- "updated": "2026-12-21T19:41:38+00:00",
+ "updated": "2026-12-21T20:02:56+00:00",
  "source": "portal+photos",
  "since": "2025-10-04",
  "all_time": {
-  "count": 1132,
-  "total": 333794.0,
+  "count": 1135,
+  "total": 334194.0,
   "biggest": 10000.0,
-  "average": 294.87
+  "average": 294.44
  },
  "last_7": {
-  "count": 54,
-  "total": 19315.0,
+  "count": 57,
+  "total": 19715.0,
   "biggest": 2500.0,
-  "average": 357.69
+  "average": 345.88
  },
  "last_30": {
-  "count": 233,
-  "total": 82745.0,
+  "count": 236,
+  "total": 83145.0,
   "biggest": 10000.0,
-  "average": 355.13
+  "average": 352.31
  },
  "last_365": {
-  "count": 1123,
-  "total": 324769.0,
+  "count": 1126,
+  "total": 325169.0,
   "biggest": 10000.0,
-  "average": 289.2
+  "average": 288.78
  },
- "per_week_average": 6951.5,
+ "per_week_average": 6960.2,
  "full_since": "2026-02-02",
  "biggest_win": {
   "date": "2026-12-04",
@@ -52,7 +52,7 @@
   },
   {
    "tier": "$100\u2013$499",
-   "count": 918
+   "count": 921
   },
   {
    "tier": "Under $100",
@@ -72,8 +72,8 @@
   },
   {
    "game": "Merry & Bright",
-   "count": 56,
-   "total": 14100.0
+   "count": 59,
+   "total": 14500.0
   },
   {
    "game": "North Pole Payout",
@@ -139,8 +139,8 @@
  "by_month": [
   {
    "month": "2026-12",
-   "total": 68245.0,
-   "count": 159
+   "total": 68645.0,
+   "count": 162
   },
   {
    "month": "2026-11",
@@ -196,7 +196,7 @@
  "by_weekday": [
   {
    "day": "Monday",
-   "count": 181
+   "count": 184
   },
   {
    "day": "Tuesday",

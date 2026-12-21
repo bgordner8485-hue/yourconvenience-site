@@ -1,32 +1,32 @@
 {
- "updated": "2026-12-21T15:22:30+00:00",
+ "updated": "2026-12-21T15:41:19+00:00",
  "source": "portal+photos",
  "since": "2025-10-04",
  "all_time": {
-  "count": 1129,
-  "total": 330844.0,
+  "count": 1131,
+  "total": 333544.0,
   "biggest": 10000.0,
-  "average": 293.04
+  "average": 294.91
  },
  "last_7": {
-  "count": 51,
-  "total": 16365.0,
+  "count": 53,
+  "total": 19065.0,
   "biggest": 2500.0,
-  "average": 320.88
+  "average": 359.72
  },
  "last_30": {
-  "count": 230,
-  "total": 79795.0,
+  "count": 232,
+  "total": 82495.0,
   "biggest": 10000.0,
-  "average": 346.93
+  "average": 355.58
  },
  "last_365": {
-  "count": 1120,
-  "total": 321819.0,
+  "count": 1122,
+  "total": 324519.0,
   "biggest": 10000.0,
-  "average": 287.34
+  "average": 289.23
  },
- "per_week_average": 6887.37,
+ "per_week_average": 6946.07,
  "full_since": "2026-02-02",
  "biggest_win": {
   "date": "2026-12-04",
@@ -44,7 +44,7 @@
   },
   {
    "tier": "$1,000\u2013$9,999",
-   "count": 62
+   "count": 63
   },
   {
    "tier": "$500\u2013$999",
@@ -52,7 +52,7 @@
   },
   {
    "tier": "$100\u2013$499",
-   "count": 916
+   "count": 917
   },
   {
    "tier": "Under $100",
@@ -86,14 +86,14 @@
    "total": 12500.0
   },
   {
+   "game": "PICK 4",
+   "count": 12,
+   "total": 12145.0
+  },
+  {
    "game": "Let It Snow",
    "count": 26,
    "total": 11750.0
-  },
-  {
-   "game": "PICK 4",
-   "count": 10,
-   "total": 9445.0
   },
   {
    "game": "Festive",
@@ -139,8 +139,8 @@
  "by_month": [
   {
    "month": "2026-12",
-   "total": 65295.0,
-   "count": 156
+   "total": 67995.0,
+   "count": 158
   },
   {
    "month": "2026-11",
@@ -196,7 +196,7 @@
  "by_weekday": [
   {
    "day": "Monday",
-   "count": 178
+   "count": 180
   },
   {
    "day": "Tuesday",

@@ -1,6 +1,22 @@
 {
   "winners": [
     {
+      "id": "1jNU7OQIV7GaprReCmr4WAAsw_IsNNBfc",
+      "date": "2026-12-22T17:46:21.797Z",
+      "image": "/winners/1jNU7OQIV7GaprReCmr4WAAsw_IsNNBfc.jpg",
+      "amount": 100.0,
+      "store": "South Williamsport",
+      "game": "Game Show"
+    },
+    {
+      "id": "1gXxd-NfVQ5Ti6RbAN8UJY3vbhTW01McE",
+      "date": "2026-12-22T17:45:50.324Z",
+      "image": "/winners/1gXxd-NfVQ5Ti6RbAN8UJY3vbhTW01McE.jpg",
+      "amount": 100.0,
+      "store": "South Williamsport",
+      "game": "Cash Spectacular"
+    },
+    {
       "id": "1gkxzpsXbV2XJpt3YVuph7lKUZRZZPmLB",
       "date": "2026-12-22T17:25:08.281Z",
       "image": "/winners/1gkxzpsXbV2XJpt3YVuph7lKUZRZZPmLB.jpg",

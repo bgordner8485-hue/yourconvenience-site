@@ -8,6 +8,33 @@ except Exception:
     pass
 from common import *
 
+# Brad 12/22: the winner posts were reaching 170-1,000 people out of 2,810 followers, with 2-8 likes and
+# almost no shares. The one post that did get shared got 4x the reach of the ones that didn't. Facebook moves
+# on shares and comments, not likes, and the old closing line ("Your next ticket could be the one. Play here.
+# Win here.") asked for neither. So every winner post now ends with a share ask and a question.
+#
+# They rotate, keyed off the photo's Drive id, because three identical posts a day is what teaches people to
+# scroll past — and Facebook discounts near-duplicate posts too.
+SHARE_LINES = [
+    "Share this with somebody who's due for a win — your friends want winners too. 🍀",
+    "Hit share. Somebody on your list could use this kind of luck this week.",
+    "Share it around — the next one could be somebody you know.",
+    "Know someone who'd want to see this? Send it their way.",
+]
+ASK_LINES = [
+    "What are you playing this week?",
+    "Which game's been treating you right lately?",
+    "What's your go-to scratch-off?",
+    "Tell us your lucky game 👇",
+]
+
+
+def closers(seed):
+    """A share ask and a question, rotated so no two posts in a row read the same."""
+    n = sum(ord(c) for c in str(seed))
+    return SHARE_LINES[n % len(SHARE_LINES)], ASK_LINES[(n // 7) % len(ASK_LINES)]
+
+
 def save_all(data, state, files, since):
     data["winners"].sort(key=lambda w: w["date"], reverse=True)
     save_json(WINNERS_JSON, data)
@@ -55,8 +82,9 @@ def main():
                 continue
             amt = money(info["amount"])
             game = f" on {info['game']}" if info["game"] else ""
+            share, ask = closers(f["id"])
             text = (f"🎉 WINNER ALERT! 🎉\nAnother {amt} winner{game} sold at {CFG['store_name']} — {info['store']}! "
-                    f"Congratulations to our lucky customer! 🍀\n\nYour next ticket could be the one. Play here. Win here.\n"
+                    f"Congratulations to our lucky customer! 🍀\n\n{share}\n\n{ask}\n\n"
                     f"{CFG['hashtags']}")
             gmb = (f"Another {amt} winning ticket{game} sold at our {info['store']} store! Congratulations! "
                    f"See all our recent winners on our website.")

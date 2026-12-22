@@ -134,7 +134,11 @@ def caption(date_str, groups):
              "", "Check your tickets — all of yesterday's draws are on the board."]
     if jackpots:
         lines += ["", "Coming up: " + "  •  ".join(jackpots[:4])]
-    lines += ["", f"Tickets sold daily at {CFG['store_name']}.", CFG["hashtags"]]
+    # Brad 12/22: same reasoning as the winner posts — ask for the share and the comment, or neither happens.
+    # Tagging someone is worth more than a share here: it puts the numbers in front of one named person.
+    lines += ["", f"Tickets sold daily at {CFG['store_name']}.",
+              "", "Tag someone who still hasn't checked their tickets 👇",
+              "", CFG["hashtags"]]
     return "\n".join(lines)
 
 

@@ -1,6 +1,30 @@
 {
   "winners": [
     {
+      "id": "1ysUxUYSOG-T7T7qQnAQlWkAdLu_JqXtW",
+      "date": "2026-12-23T01:24:01.716Z",
+      "image": "/winners/1ysUxUYSOG-T7T7qQnAQlWkAdLu_JqXtW.jpg",
+      "amount": 500.0,
+      "store": "South Williamsport",
+      "game": "Snake, Rattle & Roll"
+    },
+    {
+      "id": "1NZYIvRadOhDh8lxYKNOPgjlxNQpumiNW",
+      "date": "2026-12-23T01:23:18.080Z",
+      "image": "/winners/1NZYIvRadOhDh8lxYKNOPgjlxNQpumiNW.jpg",
+      "amount": 150.0,
+      "store": "South Williamsport",
+      "game": "Fast Play Escape room"
+    },
+    {
+      "id": "1UZJ7QUZf5qp4EhJkstR6wuwqlH2OD9j1",
+      "date": "2026-12-23T01:22:24.790Z",
+      "image": "/winners/1UZJ7QUZf5qp4EhJkstR6wuwqlH2OD9j1.jpg",
+      "amount": 150.0,
+      "store": "South Williamsport",
+      "game": "North Pole Payout"
+    },
+    {
       "id": "1h6Zyl1uZTg38BwgHcxFyqHrEJ4dh5Dvv",
       "date": "2026-12-22T19:02:52.346Z",
       "image": "/winners/1h6Zyl1uZTg38BwgHcxFyqHrEJ4dh5Dvv.jpg",

@@ -1,32 +1,32 @@
 {
- "updated": "2026-12-23T16:23:10+00:00",
+ "updated": "2026-12-23T16:42:00+00:00",
  "source": "portal+photos",
  "since": "2025-10-04",
  "all_time": {
-  "count": 1154,
-  "total": 337644.0,
+  "count": 1156,
+  "total": 337994.0,
   "biggest": 10000.0,
-  "average": 292.59
+  "average": 292.38
  },
  "last_7": {
-  "count": 63,
-  "total": 14485.0,
+  "count": 65,
+  "total": 14835.0,
   "biggest": 2500.0,
-  "average": 229.92
+  "average": 228.23
  },
  "last_30": {
-  "count": 245,
-  "total": 84695.0,
+  "count": 247,
+  "total": 85045.0,
   "biggest": 10000.0,
-  "average": 345.69
+  "average": 344.31
  },
  "last_365": {
-  "count": 1145,
-  "total": 328619.0,
+  "count": 1147,
+  "total": 328969.0,
   "biggest": 10000.0,
-  "average": 287.0
+  "average": 286.81
  },
- "per_week_average": 6991.77,
+ "per_week_average": 6999.33,
  "full_since": "2026-02-02",
  "biggest_win": {
   "date": "2026-12-04",
@@ -52,7 +52,7 @@
   },
   {
    "tier": "$100\u2013$499",
-   "count": 938
+   "count": 940
   },
   {
    "tier": "Under $100",
@@ -139,8 +139,8 @@
  "by_month": [
   {
    "month": "2026-12",
-   "total": 72095.0,
-   "count": 181
+   "total": 72445.0,
+   "count": 183
   },
   {
    "month": "2026-11",
@@ -204,7 +204,7 @@
   },
   {
    "day": "Wednesday",
-   "count": 165
+   "count": 167
   },
   {
    "day": "Thursday",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T04:24:16+00:00",
+ "updated": "2026-12-23T05:22:53+00:00",
  "draws": [
   {
    "game": "Treasure Hunt",
@@ -117,6 +117,20 @@
    "wild_ball": "6"
   },
   {
+   "game": "Millionaire for Life",
+   "slug": "millionaire-for-life",
+   "date": "12/22/2026",
+   "draw": "",
+   "numbers": [
+    "12",
+    "17",
+    "18",
+    "31",
+    "53"
+   ],
+   "bonus": "1"
+  },
+  {
    "game": "Mega Millions",
    "slug": "mega-millions",
    "date": "12/22/2026",
@@ -128,7 +142,9 @@
     "32",
     "50"
    ],
-   "mega_ball": "20"
+   "mega_ball": "20",
+   "next_jackpot": "$90,000,000",
+   "next_draw": "12/25/2026"
   },
   {
    "game": "Match 6",

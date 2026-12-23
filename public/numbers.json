@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T03:24:26+00:00",
+ "updated": "2026-12-23T04:24:16+00:00",
  "draws": [
   {
    "game": "Treasure Hunt",
@@ -115,6 +115,20 @@
     "7"
    ],
    "wild_ball": "6"
+  },
+  {
+   "game": "Mega Millions",
+   "slug": "mega-millions",
+   "date": "12/22/2026",
+   "draw": "",
+   "numbers": [
+    "13",
+    "17",
+    "20",
+    "32",
+    "50"
+   ],
+   "mega_ball": "20"
   },
   {
    "game": "Match 6",

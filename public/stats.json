@@ -1,32 +1,32 @@
 {
- "updated": "2026-12-24T13:22:22+00:00",
+ "updated": "2026-12-24T13:24:06+00:00",
  "source": "portal+photos",
  "since": "2025-10-04",
  "all_time": {
-  "count": 1159,
-  "total": 338694.0,
+  "count": 1160,
+  "total": 338844.0,
   "biggest": 10000.0,
-  "average": 292.23
+  "average": 292.11
  },
  "last_7": {
-  "count": 59,
-  "total": 13500.0,
+  "count": 60,
+  "total": 13650.0,
   "biggest": 2500.0,
-  "average": 228.81
+  "average": 227.5
  },
  "last_30": {
-  "count": 242,
-  "total": 84595.0,
+  "count": 243,
+  "total": 84745.0,
   "biggest": 10000.0,
-  "average": 349.57
+  "average": 348.74
  },
  "last_365": {
-  "count": 1150,
-  "total": 329669.0,
+  "count": 1151,
+  "total": 329819.0,
   "biggest": 10000.0,
-  "average": 286.67
+  "average": 286.55
  },
- "per_week_average": 6992.87,
+ "per_week_average": 6996.1,
  "full_since": "2026-02-02",
  "biggest_win": {
   "date": "2026-12-04",
@@ -52,7 +52,7 @@
   },
   {
    "tier": "$100\u2013$499",
-   "count": 942
+   "count": 943
   },
   {
    "tier": "Under $100",
@@ -107,8 +107,8 @@
   },
   {
    "game": "Code Word Crossword",
-   "count": 7,
-   "total": 6150.0
+   "count": 8,
+   "total": 6300.0
   },
   {
    "game": "Snake, Rattle & Roll",
@@ -139,8 +139,8 @@
  "by_month": [
   {
    "month": "2026-12",
-   "total": 73145.0,
-   "count": 186
+   "total": 73295.0,
+   "count": 187
   },
   {
    "month": "2026-11",
@@ -208,7 +208,7 @@
   },
   {
    "day": "Thursday",
-   "count": 150
+   "count": 151
   },
   {
    "day": "Friday",

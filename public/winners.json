@@ -1,6 +1,38 @@
 {
   "winners": [
     {
+      "id": "1b8r-6Sje1OrwtEUncQ8Dea3N5ZQkYZvr",
+      "date": "2026-12-24T13:48:32.277Z",
+      "image": "/winners/1b8r-6Sje1OrwtEUncQ8Dea3N5ZQkYZvr.jpg",
+      "amount": 100.0,
+      "store": "South Williamsport",
+      "game": "Festive"
+    },
+    {
+      "id": "1W7hzlSr_Hd7Yo_A1cnSr3QQQBIDUVhPX",
+      "date": "2026-12-24T13:48:10.645Z",
+      "image": "/winners/1W7hzlSr_Hd7Yo_A1cnSr3QQQBIDUVhPX.jpg",
+      "amount": 100.0,
+      "store": "South Williamsport",
+      "game": "Merry & Bright"
+    },
+    {
+      "id": "1ihiTSDbflRluwJotAeFbD3Qs0CnjDy_E",
+      "date": "2026-12-24T13:47:47.128Z",
+      "image": "/winners/1ihiTSDbflRluwJotAeFbD3Qs0CnjDy_E.jpg",
+      "amount": 200.0,
+      "store": "South Williamsport",
+      "game": "Merry & Bright"
+    },
+    {
+      "id": "1in6DdPBnyOZsMgjYcQu95ynQKBDEfVrR",
+      "date": "2026-12-24T13:47:21.718Z",
+      "image": "/winners/1in6DdPBnyOZsMgjYcQu95ynQKBDEfVrR.jpg",
+      "amount": 250.0,
+      "store": "South Williamsport",
+      "game": "The Game of Life"
+    },
+    {
       "id": "11p1QXBoXl-EBwUCBP1Y-yeqyS_zOPwhA",
       "date": "2026-12-24T13:08:38.357Z",
       "image": "/winners/11p1QXBoXl-EBwUCBP1Y-yeqyS_zOPwhA.jpg",

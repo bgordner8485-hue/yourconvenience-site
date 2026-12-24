@@ -1,32 +1,32 @@
 {
- "updated": "2026-12-24T12:41:55+00:00",
+ "updated": "2026-12-24T13:03:05+00:00",
  "source": "portal+photos",
  "since": "2025-10-04",
  "all_time": {
-  "count": 1156,
-  "total": 337994.0,
+  "count": 1159,
+  "total": 338694.0,
   "biggest": 10000.0,
-  "average": 292.38
+  "average": 292.23
  },
  "last_7": {
-  "count": 56,
-  "total": 12800.0,
+  "count": 59,
+  "total": 13500.0,
   "biggest": 2500.0,
-  "average": 228.57
+  "average": 228.81
  },
  "last_30": {
-  "count": 239,
-  "total": 83895.0,
+  "count": 242,
+  "total": 84595.0,
   "biggest": 10000.0,
-  "average": 351.03
+  "average": 349.57
  },
  "last_365": {
-  "count": 1147,
-  "total": 328969.0,
+  "count": 1150,
+  "total": 329669.0,
   "biggest": 10000.0,
-  "average": 286.81
+  "average": 286.67
  },
- "per_week_average": 6977.79,
+ "per_week_average": 6992.87,
  "full_since": "2026-02-02",
  "biggest_win": {
   "date": "2026-12-04",
@@ -48,11 +48,11 @@
   },
   {
    "tier": "$500\u2013$999",
-   "count": 152
+   "count": 153
   },
   {
    "tier": "$100\u2013$499",
-   "count": 940
+   "count": 942
   },
   {
    "tier": "Under $100",
@@ -72,8 +72,8 @@
   },
   {
    "game": "Merry & Bright",
-   "count": 62,
-   "total": 14800.0
+   "count": 63,
+   "total": 14900.0
   },
   {
    "game": "North Pole Payout",
@@ -102,8 +102,8 @@
   },
   {
    "game": "Cash Money",
-   "count": 38,
-   "total": 8250.0
+   "count": 39,
+   "total": 8750.0
   },
   {
    "game": "Code Word Crossword",
@@ -139,8 +139,8 @@
  "by_month": [
   {
    "month": "2026-12",
-   "total": 72445.0,
-   "count": 183
+   "total": 73145.0,
+   "count": 186
   },
   {
    "month": "2026-11",
@@ -208,7 +208,7 @@
   },
   {
    "day": "Thursday",
-   "count": 147
+   "count": 150
   },
   {
    "day": "Friday",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T05:22:43+00:00",
+ "updated": "2026-12-24T06:31:35+00:00",
  "source": "portal+photos",
  "since": "2025-10-04",
  "all_time": {
@@ -227,21 +227,21 @@
  "counter": {
   "source": "Daily Pays",
   "since": "2026-11-04",
-  "days": 46,
-  "total": 195673.5,
+  "days": 47,
+  "total": 199023.5,
   "complete": false,
-  "streak": 19,
-  "pays": 4423,
+  "streak": 20,
+  "pays": 4550,
   "last_7": {
-   "total": 22590.0,
-   "pays": 536,
-   "days": 5
+   "total": 25940.0,
+   "pays": 663,
+   "days": 6
   },
   "last_30": {
-   "total": 123352.5,
-   "pays": 2928,
-   "days": 27
+   "total": 126702.5,
+   "pays": 3055,
+   "days": 28
   },
-  "per_week_average": 26857.15
+  "per_week_average": 27316.95
  }
 }

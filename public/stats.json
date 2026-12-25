@@ -1,32 +1,32 @@
 {
- "updated": "2026-12-25T12:41:36+00:00",
+ "updated": "2026-12-25T13:03:04+00:00",
  "source": "portal+photos",
  "since": "2025-10-04",
  "all_time": {
-  "count": 1168,
-  "total": 340994.0,
+  "count": 1169,
+  "total": 341094.0,
   "biggest": 10000.0,
-  "average": 291.95
+  "average": 291.78
  },
  "last_7": {
-  "count": 55,
-  "total": 13300.0,
+  "count": 56,
+  "total": 13400.0,
   "biggest": 2500.0,
-  "average": 241.82
+  "average": 239.29
  },
  "last_30": {
-  "count": 245,
-  "total": 86095.0,
+  "count": 246,
+  "total": 86195.0,
   "biggest": 10000.0,
-  "average": 351.41
+  "average": 350.39
  },
  "last_365": {
-  "count": 1159,
-  "total": 331969.0,
+  "count": 1160,
+  "total": 332069.0,
   "biggest": 10000.0,
-  "average": 286.43
+  "average": 286.27
  },
- "per_week_average": 7020.81,
+ "per_week_average": 7022.95,
  "full_since": "2026-02-02",
  "biggest_win": {
   "date": "2026-12-04",
@@ -52,7 +52,7 @@
   },
   {
    "tier": "$100\u2013$499",
-   "count": 949
+   "count": 950
   },
   {
    "tier": "Under $100",
@@ -117,8 +117,8 @@
   },
   {
    "game": "Million Dollar Win It All",
-   "count": 20,
-   "total": 5300.0
+   "count": 21,
+   "total": 5400.0
   },
   {
    "game": "JACKPOT",
@@ -139,8 +139,8 @@
  "by_month": [
   {
    "month": "2026-12",
-   "total": 75445.0,
-   "count": 195
+   "total": 75545.0,
+   "count": 196
   },
   {
    "month": "2026-11",
@@ -212,7 +212,7 @@
   },
   {
    "day": "Friday",
-   "count": 237
+   "count": 238
   },
   {
    "day": "Saturday",

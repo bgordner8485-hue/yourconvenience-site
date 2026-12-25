@@ -1,32 +1,32 @@
 {
- "updated": "2026-12-25T18:41:38+00:00",
+ "updated": "2026-12-25T19:03:06+00:00",
  "source": "portal+photos",
  "since": "2025-10-04",
  "all_time": {
-  "count": 1169,
-  "total": 341094.0,
+  "count": 1174,
+  "total": 342994.0,
   "biggest": 10000.0,
-  "average": 291.78
+  "average": 292.16
  },
  "last_7": {
-  "count": 56,
-  "total": 13400.0,
+  "count": 61,
+  "total": 15300.0,
   "biggest": 2500.0,
-  "average": 239.29
+  "average": 250.82
  },
  "last_30": {
-  "count": 246,
-  "total": 86195.0,
+  "count": 251,
+  "total": 88095.0,
   "biggest": 10000.0,
-  "average": 350.39
+  "average": 350.98
  },
  "last_365": {
-  "count": 1160,
-  "total": 332069.0,
+  "count": 1165,
+  "total": 333969.0,
   "biggest": 10000.0,
-  "average": 286.27
+  "average": 286.67
  },
- "per_week_average": 7022.95,
+ "per_week_average": 7063.75,
  "full_since": "2026-02-02",
  "biggest_win": {
   "date": "2026-12-04",
@@ -44,15 +44,15 @@
   },
   {
    "tier": "$1,000\u2013$9,999",
-   "count": 63
+   "count": 64
   },
   {
    "tier": "$500\u2013$999",
-   "count": 155
+   "count": 156
   },
   {
    "tier": "$100\u2013$499",
-   "count": 950
+   "count": 953
   },
   {
    "tier": "Under $100",
@@ -97,8 +97,8 @@
   },
   {
    "game": "Festive",
-   "count": 37,
-   "total": 9700.0
+   "count": 38,
+   "total": 9800.0
   },
   {
    "game": "Cash Money",
@@ -107,8 +107,8 @@
   },
   {
    "game": "Code Word Crossword",
-   "count": 8,
-   "total": 6300.0
+   "count": 9,
+   "total": 7300.0
   },
   {
    "game": "Snake, Rattle & Roll",
@@ -139,8 +139,8 @@
  "by_month": [
   {
    "month": "2026-12",
-   "total": 75545.0,
-   "count": 196
+   "total": 77445.0,
+   "count": 201
   },
   {
    "month": "2026-11",
@@ -212,7 +212,7 @@
   },
   {
    "day": "Friday",
-   "count": 238
+   "count": 243
   },
   {
    "day": "Saturday",

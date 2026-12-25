@@ -1,6 +1,46 @@
 {
   "winners": [
     {
+      "id": "1hsFcpSH6UQ4ljaR1lwpQkYKm4vEWtoM7",
+      "date": "2026-12-25T18:59:32.453Z",
+      "image": "/winners/1hsFcpSH6UQ4ljaR1lwpQkYKm4vEWtoM7.jpg",
+      "amount": 1000.0,
+      "store": "South Williamsport",
+      "game": "Code Word Crossword"
+    },
+    {
+      "id": "1q8z3e0d2ADpPEa501sSM1Wurf7G1dwWw",
+      "date": "2026-12-25T18:50:27.358Z",
+      "image": "/winners/1q8z3e0d2ADpPEa501sSM1Wurf7G1dwWw.jpg",
+      "amount": 200.0,
+      "store": "South Williamsport",
+      "game": "Cash Spectacular"
+    },
+    {
+      "id": "12TWUxfmkOppBjVxxpV6DFWeRXXYeP8Hq",
+      "date": "2026-12-25T18:49:49.970Z",
+      "image": "/winners/12TWUxfmkOppBjVxxpV6DFWeRXXYeP8Hq.jpg",
+      "amount": 100.0,
+      "store": "South Williamsport",
+      "game": "a Year for Life"
+    },
+    {
+      "id": "1jyD7T55GEiLRxd47JCo2uzxfkreL9YmU",
+      "date": "2026-12-25T18:48:10.221Z",
+      "image": "/winners/1jyD7T55GEiLRxd47JCo2uzxfkreL9YmU.jpg",
+      "amount": 100.0,
+      "store": "South Williamsport",
+      "game": "Festive"
+    },
+    {
+      "id": "1vI3gHbQjlUVb9SpqDjSRB7Cf1QAcB1Wc",
+      "date": "2026-12-25T18:46:58.620Z",
+      "image": "/winners/1vI3gHbQjlUVb9SpqDjSRB7Cf1QAcB1Wc.jpg",
+      "amount": 500.0,
+      "store": "South Williamsport",
+      "game": "Blowout"
+    },
+    {
       "id": "1eue7ESTqAcNIlbTohYE_z1s1vj2jipUp",
       "date": "2026-12-25T12:54:47.259Z",
       "image": "/winners/1eue7ESTqAcNIlbTohYE_z1s1vj2jipUp.jpg",

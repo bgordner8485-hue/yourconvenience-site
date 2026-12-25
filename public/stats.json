@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T23:41:37+00:00",
+ "updated": "2026-12-25T00:06:50+00:00",
  "source": "portal+photos",
  "since": "2025-10-04",
  "all_time": {
@@ -9,16 +9,16 @@
   "average": 291.5
  },
  "last_7": {
-  "count": 65,
-  "total": 14400.0,
+  "count": 52,
+  "total": 11900.0,
   "biggest": 2500.0,
-  "average": 221.54
+  "average": 228.85
  },
  "last_30": {
-  "count": 248,
-  "total": 85495.0,
+  "count": 242,
+  "total": 84695.0,
   "biggest": 10000.0,
-  "average": 344.74
+  "average": 349.98
  },
  "last_365": {
   "count": 1156,
@@ -26,7 +26,7 @@
   "biggest": 10000.0,
   "average": 285.96
  },
- "per_week_average": 7012.26,
+ "per_week_average": 6990.75,
  "full_since": "2026-02-02",
  "biggest_win": {
   "date": "2026-12-04",
@@ -233,15 +233,15 @@
   "streak": 20,
   "pays": 4550,
   "last_7": {
-   "total": 25940.0,
-   "pays": 663,
-   "days": 6
+   "total": 22335.0,
+   "pays": 534,
+   "days": 5
   },
   "last_30": {
-   "total": 126702.5,
-   "pays": 3055,
-   "days": 28
+   "total": 122666.5,
+   "pays": 2934,
+   "days": 27
   },
-  "per_week_average": 27316.95
+  "per_week_average": 26791.62
  }
 }

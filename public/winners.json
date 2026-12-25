@@ -1,6 +1,30 @@
 {
   "winners": [
     {
+      "id": "1-RBXOW3UkEBfwgIBddpv6EpUPLgurvAt",
+      "date": "2026-12-25T05:42:18.801Z",
+      "image": "/winners/1-RBXOW3UkEBfwgIBddpv6EpUPLgurvAt.jpg",
+      "amount": 300.0,
+      "store": "South Williamsport",
+      "game": "Jingle All the Way"
+    },
+    {
+      "id": "1rGdG1biRjiBABdPOO3N49jn0hc_4aOY7",
+      "date": "2026-12-25T05:41:15.439Z",
+      "image": "/winners/1rGdG1biRjiBABdPOO3N49jn0hc_4aOY7.jpg",
+      "amount": 600.0,
+      "store": "South Williamsport",
+      "game": "Pick 4"
+    },
+    {
+      "id": "1xOtoW3o0LebNiiitaeTeRZ2g9r_Dj6iS",
+      "date": "2026-12-25T05:40:17.406Z",
+      "image": "/winners/1xOtoW3o0LebNiiitaeTeRZ2g9r_Dj6iS.jpg",
+      "amount": 500.0,
+      "store": "South Williamsport",
+      "game": "Merry & Bright"
+    },
+    {
       "id": "1pRO5tu71AhoXZkSfEb4-0i0lOfOYo_Nk",
       "date": "2026-12-24T16:32:41.928Z",
       "image": "/winners/1pRO5tu71AhoXZkSfEb4-0i0lOfOYo_Nk.jpg",

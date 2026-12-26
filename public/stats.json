@@ -1,32 +1,32 @@
 {
- "updated": "2026-12-25T23:41:53+00:00",
+ "updated": "2026-12-26T00:05:40+00:00",
  "source": "portal+photos",
  "since": "2025-10-04",
  "all_time": {
-  "count": 1174,
-  "total": 342994.0,
+  "count": 1175,
+  "total": 347994.0,
   "biggest": 10000.0,
-  "average": 292.16
+  "average": 296.17
  },
  "last_7": {
-  "count": 61,
-  "total": 15300.0,
-  "biggest": 2500.0,
-  "average": 250.82
+  "count": 53,
+  "total": 18700.0,
+  "biggest": 5000.0,
+  "average": 352.83
  },
  "last_30": {
-  "count": 251,
-  "total": 88095.0,
+  "count": 236,
+  "total": 90495.0,
   "biggest": 10000.0,
-  "average": 350.98
+  "average": 383.45
  },
  "last_365": {
   "count": 1165,
-  "total": 333969.0,
+  "total": 337969.0,
   "biggest": 10000.0,
-  "average": 286.67
+  "average": 290.1
  },
- "per_week_average": 7063.75,
+ "per_week_average": 7149.18,
  "full_since": "2026-02-02",
  "biggest_win": {
   "date": "2026-12-04",
@@ -44,7 +44,7 @@
   },
   {
    "tier": "$1,000\u2013$9,999",
-   "count": 64
+   "count": 65
   },
   {
    "tier": "$500\u2013$999",
@@ -76,6 +76,11 @@
    "total": 15800.0
   },
   {
+   "game": "Festive",
+   "count": 39,
+   "total": 14800.0
+  },
+  {
    "game": "North Pole Payout",
    "count": 18,
    "total": 13500.0
@@ -94,11 +99,6 @@
    "game": "Let It Snow",
    "count": 27,
    "total": 11850.0
-  },
-  {
-   "game": "Festive",
-   "count": 38,
-   "total": 9800.0
   },
   {
    "game": "Cash Money",
@@ -139,8 +139,8 @@
  "by_month": [
   {
    "month": "2026-12",
-   "total": 77445.0,
-   "count": 201
+   "total": 82445.0,
+   "count": 202
   },
   {
    "month": "2026-11",
@@ -216,7 +216,7 @@
   },
   {
    "day": "Saturday",
-   "count": 99
+   "count": 100
   },
   {
    "day": "Sunday",
@@ -233,15 +233,15 @@
   "streak": 21,
   "pays": 4653,
   "last_7": {
-   "total": 26906.0,
-   "pays": 637,
-   "days": 6
+   "total": 21124.0,
+   "pays": 518,
+   "days": 5
   },
   "last_30": {
-   "total": 127237.5,
-   "pays": 3037,
-   "days": 28
+   "total": 125402.0,
+   "pays": 2972,
+   "days": 27
   },
-  "per_week_average": 27406.95
+  "per_week_average": 26889.84
  }
 }

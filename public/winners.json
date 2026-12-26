@@ -1,6 +1,30 @@
 {
   "winners": [
     {
+      "id": "1Kg835wUfw-fHWNCunjuox1Q2D6USUQpy",
+      "date": "2026-12-26T00:31:44.243Z",
+      "image": "/winners/1Kg835wUfw-fHWNCunjuox1Q2D6USUQpy.jpg",
+      "amount": 100.0,
+      "store": "South Williamsport",
+      "game": "Festive"
+    },
+    {
+      "id": "1JEKidJwJnZiFj2Y4uQ1du3_Qf6RBmQeQ",
+      "date": "2026-12-26T00:30:32.500Z",
+      "image": "/winners/1JEKidJwJnZiFj2Y4uQ1du3_Qf6RBmQeQ.jpg",
+      "amount": 100.0,
+      "store": "South Williamsport",
+      "game": "Festive"
+    },
+    {
+      "id": "10CNw4DU1B2za88_SXvtNR8ydFFsxYDAO",
+      "date": "2026-12-26T00:29:40.766Z",
+      "image": "/winners/10CNw4DU1B2za88_SXvtNR8ydFFsxYDAO.jpg",
+      "amount": 450.0,
+      "store": "South Williamsport",
+      "game": "Let it Snow"
+    },
+    {
       "id": "122bl7sOmVW1rPJfCOWX6Z7Xyxnpjc0TM",
       "date": "2026-12-26T00:00:12.532Z",
       "image": "/winners/122bl7sOmVW1rPJfCOWX6Z7Xyxnpjc0TM.jpg",

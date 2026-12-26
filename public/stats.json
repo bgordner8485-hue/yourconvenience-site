@@ -1,32 +1,32 @@
 {
- "updated": "2026-12-26T00:38:36+00:00",
+ "updated": "2026-12-26T00:40:16+00:00",
  "source": "portal+photos",
  "since": "2025-10-04",
  "all_time": {
-  "count": 1175,
-  "total": 347994.0,
+  "count": 1178,
+  "total": 348644.0,
   "biggest": 10000.0,
-  "average": 296.17
+  "average": 295.96
  },
  "last_7": {
-  "count": 53,
-  "total": 18700.0,
+  "count": 56,
+  "total": 19350.0,
   "biggest": 5000.0,
-  "average": 352.83
+  "average": 345.54
  },
  "last_30": {
-  "count": 236,
-  "total": 90495.0,
+  "count": 239,
+  "total": 91145.0,
   "biggest": 10000.0,
-  "average": 383.45
+  "average": 381.36
  },
  "last_365": {
-  "count": 1165,
-  "total": 337969.0,
+  "count": 1168,
+  "total": 338619.0,
   "biggest": 10000.0,
-  "average": 290.1
+  "average": 289.91
  },
- "per_week_average": 7149.18,
+ "per_week_average": 7163.1,
  "full_since": "2026-02-02",
  "biggest_win": {
   "date": "2026-12-04",
@@ -52,7 +52,7 @@
   },
   {
    "tier": "$100\u2013$499",
-   "count": 953
+   "count": 956
   },
   {
    "tier": "Under $100",
@@ -77,8 +77,8 @@
   },
   {
    "game": "Festive",
-   "count": 39,
-   "total": 14800.0
+   "count": 41,
+   "total": 15000.0
   },
   {
    "game": "North Pole Payout",
@@ -97,8 +97,8 @@
   },
   {
    "game": "Let It Snow",
-   "count": 27,
-   "total": 11850.0
+   "count": 28,
+   "total": 12300.0
   },
   {
    "game": "Cash Money",
@@ -139,8 +139,8 @@
  "by_month": [
   {
    "month": "2026-12",
-   "total": 82445.0,
-   "count": 202
+   "total": 83095.0,
+   "count": 205
   },
   {
    "month": "2026-11",
@@ -216,7 +216,7 @@
   },
   {
    "day": "Saturday",
-   "count": 100
+   "count": 103
   },
   {
    "day": "Sunday",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T04:23:41+00:00",
+ "updated": "2026-12-26T05:22:52+00:00",
  "draws": [
   {
    "game": "Treasure Hunt",
@@ -28,7 +28,7 @@
     "6",
     "8"
    ],
-   "wild_ball": "5"
+   "wild_ball": "0"
   },
   {
    "game": "PICK 5",
@@ -55,7 +55,7 @@
     "3",
     "0"
    ],
-   "wild_ball": "5"
+   "wild_ball": "0"
   },
   {
    "game": "PICK 4",
@@ -80,7 +80,7 @@
     "4",
     "6"
    ],
-   "wild_ball": "5"
+   "wild_ball": "0"
   },
   {
    "game": "PICK 3",
@@ -103,7 +103,7 @@
     "2",
     "6"
    ],
-   "wild_ball": "5"
+   "wild_ball": "0"
   },
   {
    "game": "PICK 2",
@@ -115,6 +115,20 @@
     "4"
    ],
    "wild_ball": "4"
+  },
+  {
+   "game": "Millionaire for Life",
+   "slug": "millionaire-for-life",
+   "date": "12/25/2026",
+   "draw": "",
+   "numbers": [
+    "1",
+    "15",
+    "17",
+    "35",
+    "45"
+   ],
+   "bonus": "3"
   },
   {
    "game": "Mega Millions",

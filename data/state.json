@@ -2070,8 +2070,8 @@
         "amount": 113000000
       },
       "Mega Millions": {
-        "tier": 0,
-        "amount": 90000000
+        "tier": 100,
+        "amount": 100000000
       }
     },
     "announced_games": [

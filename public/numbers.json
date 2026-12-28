@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T16:23:19+00:00",
+ "updated": "2026-12-28T17:22:01+00:00",
  "draws": [
   {
    "game": "Treasure Hunt",
@@ -383,7 +383,7 @@
     "6",
     "8"
    ],
-   "wild_ball": "0"
+   "wild_ball": "5"
   },
   {
    "game": "PICK 5",
@@ -410,7 +410,7 @@
     "3",
     "0"
    ],
-   "wild_ball": "0"
+   "wild_ball": "5"
   },
   {
    "game": "PICK 4",
@@ -435,7 +435,7 @@
     "4",
     "6"
    ],
-   "wild_ball": "0"
+   "wild_ball": "5"
   },
   {
    "game": "PICK 3",
@@ -458,7 +458,7 @@
     "2",
     "6"
    ],
-   "wild_ball": "0"
+   "wild_ball": "5"
   },
   {
    "game": "PICK 2",

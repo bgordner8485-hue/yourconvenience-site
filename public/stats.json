@@ -1,32 +1,32 @@
 {
- "updated": "2026-12-29T00:49:20+00:00",
+ "updated": "2026-12-29T01:07:59+00:00",
  "source": "portal+photos",
  "since": "2025-10-04",
  "all_time": {
-  "count": 1197,
-  "total": 352844.0,
+  "count": 1201,
+  "total": 353644.0,
   "biggest": 10000.0,
-  "average": 294.77
+  "average": 294.46
  },
  "last_7": {
-  "count": 61,
-  "total": 18550.0,
+  "count": 65,
+  "total": 19350.0,
   "biggest": 5000.0,
-  "average": 304.1
+  "average": 297.69
  },
  "last_30": {
-  "count": 232,
-  "total": 89395.0,
+  "count": 236,
+  "total": 90195.0,
   "biggest": 10000.0,
-  "average": 385.32
+  "average": 382.18
  },
  "last_365": {
-  "count": 1186,
-  "total": 341819.0,
+  "count": 1190,
+  "total": 342619.0,
   "biggest": 10000.0,
-  "average": 288.21
+  "average": 287.92
  },
- "per_week_average": 7187.07,
+ "per_week_average": 7204.04,
  "full_since": "2026-02-02",
  "biggest_win": {
   "date": "2026-12-04",
@@ -48,11 +48,11 @@
   },
   {
    "tier": "$500\u2013$999",
-   "count": 158
+   "count": 159
   },
   {
    "tier": "$100\u2013$499",
-   "count": 973
+   "count": 976
   },
   {
    "tier": "Under $100",
@@ -72,8 +72,8 @@
   },
   {
    "game": "Merry & Bright",
-   "count": 68,
-   "total": 15900.0
+   "count": 69,
+   "total": 16000.0
   },
   {
    "game": "Festive",
@@ -82,8 +82,8 @@
   },
   {
    "game": "North Pole Payout",
-   "count": 19,
-   "total": 13650.0
+   "count": 20,
+   "total": 14150.0
   },
   {
    "game": "PICK 4",
@@ -112,13 +112,13 @@
   },
   {
    "game": "Million Dollar Win It All",
-   "count": 22,
-   "total": 5900.0
+   "count": 23,
+   "total": 6000.0
   },
   {
    "game": "Snake, Rattle & Roll",
-   "count": 25,
-   "total": 5500.0
+   "count": 26,
+   "total": 5600.0
   },
   {
    "game": "JACKPOT",
@@ -139,8 +139,8 @@
  "by_month": [
   {
    "month": "2026-12",
-   "total": 87295.0,
-   "count": 224
+   "total": 88095.0,
+   "count": 228
   },
   {
    "month": "2026-11",
@@ -200,7 +200,7 @@
   },
   {
    "day": "Tuesday",
-   "count": 175
+   "count": 179
   },
   {
    "day": "Wednesday",

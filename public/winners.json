@@ -1,6 +1,38 @@
 {
   "winners": [
     {
+      "id": "1daAOk_pVY3BlgeMONXFK__M1JS8k6GXT",
+      "date": "2026-12-29T00:57:20.839Z",
+      "image": "/winners/1daAOk_pVY3BlgeMONXFK__M1JS8k6GXT.jpg",
+      "amount": 500.0,
+      "store": "South Williamsport",
+      "game": "North Pole Payout"
+    },
+    {
+      "id": "1wzorQq8YFIBCBDhLRvD8wi8y-wTPg7lU",
+      "date": "2026-12-29T00:56:28.822Z",
+      "image": "/winners/1wzorQq8YFIBCBDhLRvD8wi8y-wTPg7lU.jpg",
+      "amount": 100.0,
+      "store": "South Williamsport",
+      "game": "Million Dollar Win It All"
+    },
+    {
+      "id": "1MUTB_qIebOTl553Am4rLHllivA0FyYRo",
+      "date": "2026-12-29T00:55:38.063Z",
+      "image": "/winners/1MUTB_qIebOTl553Am4rLHllivA0FyYRo.jpg",
+      "amount": 100.0,
+      "store": "South Williamsport",
+      "game": "Snake, Rattle & Roll"
+    },
+    {
+      "id": "1brUE_BSUA9tnmUsOgD_ijgZb8pZkajZU",
+      "date": "2026-12-29T00:54:46.388Z",
+      "image": "/winners/1brUE_BSUA9tnmUsOgD_ijgZb8pZkajZU.jpg",
+      "amount": 100.0,
+      "store": "South Williamsport",
+      "game": "Merry & Bright"
+    },
+    {
       "id": "1OUMp-wG1jIhjE-dbHkLraXa_ZUjiT4Kw",
       "date": "2026-12-28T19:59:32.254Z",
       "image": "/winners/1OUMp-wG1jIhjE-dbHkLraXa_ZUjiT4Kw.jpg",

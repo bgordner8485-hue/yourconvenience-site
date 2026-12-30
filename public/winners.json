@@ -1,6 +1,54 @@
 {
   "winners": [
     {
+      "id": "1muWzXjjpno60ukqsqGVSRae47wBD6Nx6",
+      "date": "2026-12-30T03:40:00.289Z",
+      "image": "/winners/1muWzXjjpno60ukqsqGVSRae47wBD6Nx6.jpg",
+      "amount": 300.0,
+      "store": "South Williamsport",
+      "game": "3s a Charm"
+    },
+    {
+      "id": "1R6GgJ5ibbXfLaSgRNESHMW0TNXO4mkSG",
+      "date": "2026-12-30T03:39:41.186Z",
+      "image": "/winners/1R6GgJ5ibbXfLaSgRNESHMW0TNXO4mkSG.jpg",
+      "amount": 100.0,
+      "store": "South Williamsport",
+      "game": "Merry & Bright"
+    },
+    {
+      "id": "1ulXoVL0kfnCAs-RrAt7AxC3RUYxtGH2A",
+      "date": "2026-12-30T03:39:16.958Z",
+      "image": "/winners/1ulXoVL0kfnCAs-RrAt7AxC3RUYxtGH2A.jpg",
+      "amount": 100.0,
+      "store": "South Williamsport",
+      "game": "Merry & Bright"
+    },
+    {
+      "id": "1vIPIalcdGeTqfjX2xpMP8W84eYJhN7l1",
+      "date": "2026-12-30T03:38:55.122Z",
+      "image": "/winners/1vIPIalcdGeTqfjX2xpMP8W84eYJhN7l1.jpg",
+      "amount": 100.0,
+      "store": "South Williamsport",
+      "game": "Festive"
+    },
+    {
+      "id": "1Q4sdRDn4LA2US4VppBC2dJcpTKkeEUA2",
+      "date": "2026-12-30T03:38:38.932Z",
+      "image": "/winners/1Q4sdRDn4LA2US4VppBC2dJcpTKkeEUA2.jpg",
+      "amount": 100.0,
+      "store": "South Williamsport",
+      "game": "Merry & Bright"
+    },
+    {
+      "id": "1CMovTpEg1-qomIv63KivsvFEOElUZRRY",
+      "date": "2026-12-30T03:38:18.042Z",
+      "image": "/winners/1CMovTpEg1-qomIv63KivsvFEOElUZRRY.jpg",
+      "amount": 100.0,
+      "store": "South Williamsport",
+      "game": "Fast Play"
+    },
+    {
       "id": "1z6xE-8ocR59L0u4cbtpp0pmk72EuD4Uu",
       "date": "2026-12-30T01:56:15.886Z",
       "image": "/winners/1z6xE-8ocR59L0u4cbtpp0pmk72EuD4Uu.jpg",

@@ -1,6 +1,22 @@
 {
   "winners": [
     {
+      "id": "1kyx18EpsgAf4ZeTaFmcp_RHcIPc1Z4WZ",
+      "date": "2026-12-30T12:46:15.886Z",
+      "image": "/winners/1kyx18EpsgAf4ZeTaFmcp_RHcIPc1Z4WZ.jpg",
+      "amount": 100.0,
+      "store": "South Williamsport",
+      "game": "100X THE MONEY"
+    },
+    {
+      "id": "1lOfmE0yD8B74wpDY2ugvNQa8rBwT45Qb",
+      "date": "2026-12-30T12:45:42.780Z",
+      "image": "/winners/1lOfmE0yD8B74wpDY2ugvNQa8rBwT45Qb.jpg",
+      "amount": 500.0,
+      "store": "South Williamsport",
+      "game": "500X THE MONEY"
+    },
+    {
       "id": "1muWzXjjpno60ukqsqGVSRae47wBD6Nx6",
       "date": "2026-12-30T03:40:00.289Z",
       "image": "/winners/1muWzXjjpno60ukqsqGVSRae47wBD6Nx6.jpg",

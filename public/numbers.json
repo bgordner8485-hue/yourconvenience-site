@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T05:22:50+00:00",
+ "updated": "2026-12-30T06:31:29+00:00",
  "draws": [
   {
    "game": "Treasure Hunt",
@@ -142,7 +142,9 @@
     "52",
     "55"
    ],
-   "mega_ball": "5"
+   "mega_ball": "5",
+   "next_jackpot": "$110,000,000",
+   "next_draw": "01/01/2027"
   },
   {
    "game": "Match 6",

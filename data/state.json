@@ -2101,12 +2101,12 @@
   "alerts": {
     "jackpots": {
       "Powerball": {
-        "tier": 100,
-        "amount": 113000000
+        "tier": 150,
+        "amount": 165000000
       },
       "Mega Millions": {
         "tier": 100,
-        "amount": 100000000
+        "amount": 110000000
       }
     },
     "announced_games": [

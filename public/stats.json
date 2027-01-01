@@ -1,32 +1,32 @@
 {
- "updated": "2027-01-01T12:27:10+00:00",
+ "updated": "2027-01-01T12:41:41+00:00",
  "source": "portal+photos",
  "since": "2025-10-04",
  "all_time": {
-  "count": 1214,
-  "total": 356894.0,
+  "count": 1224,
+  "total": 358844.0,
   "biggest": 10000.0,
-  "average": 293.98
+  "average": 293.17
  },
  "last_7": {
-  "count": 49,
-  "total": 17300.0,
+  "count": 59,
+  "total": 19250.0,
   "biggest": 5000.0,
-  "average": 353.06
+  "average": 326.27
  },
  "last_30": {
-  "count": 228,
-  "total": 83045.0,
+  "count": 238,
+  "total": 84995.0,
   "biggest": 10000.0,
-  "average": 364.23
+  "average": 357.12
  },
  "last_365": {
-  "count": 1202,
-  "total": 344869.0,
+  "count": 1212,
+  "total": 346819.0,
   "biggest": 10000.0,
-  "average": 286.91
+  "average": 286.15
  },
- "per_week_average": 7207.46,
+ "per_week_average": 7248.45,
  "full_since": "2026-02-02",
  "biggest_win": {
   "date": "2026-12-04",
@@ -48,11 +48,11 @@
   },
   {
    "tier": "$500\u2013$999",
-   "count": 161
+   "count": 162
   },
   {
    "tier": "$100\u2013$499",
-   "count": 986
+   "count": 995
   },
   {
    "tier": "Under $100",
@@ -72,8 +72,8 @@
   },
   {
    "game": "Merry & Bright",
-   "count": 73,
-   "total": 16400.0
+   "count": 76,
+   "total": 16700.0
   },
   {
    "game": "Festive",
@@ -87,8 +87,8 @@
   },
   {
    "game": "PICK 4",
-   "count": 13,
-   "total": 12745.0
+   "count": 14,
+   "total": 13145.0
   },
   {
    "game": "Pick 4 Evening",
@@ -127,8 +127,8 @@
   },
   {
    "game": "Payout",
-   "count": 6,
-   "total": 4500.0
+   "count": 7,
+   "total": 4650.0
   },
   {
    "game": "Blowout",
@@ -139,8 +139,8 @@
  "by_month": [
   {
    "month": "2027-01",
-   "total": 1000.0,
-   "count": 1
+   "total": 2950.0,
+   "count": 11
   },
   {
    "month": "2026-12",
@@ -217,7 +217,7 @@
   },
   {
    "day": "Friday",
-   "count": 244
+   "count": 254
   },
   {
    "day": "Saturday",

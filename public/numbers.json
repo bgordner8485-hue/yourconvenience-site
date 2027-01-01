@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:22:21+00:00",
+ "updated": "2027-01-01T00:43:16+00:00",
  "draws": [
   {
    "game": "Treasure Hunt",
@@ -31,6 +31,20 @@
    "wild_ball": "2"
   },
   {
+   "game": "PICK 5",
+   "slug": "pick-5",
+   "date": "12/31/2026",
+   "draw": "Evening",
+   "numbers": [
+    "2",
+    "4",
+    "1",
+    "0",
+    "9"
+   ],
+   "wild_ball": "1"
+  },
+  {
    "game": "PICK 4",
    "slug": "pick-4",
    "date": "12/31/2026",
@@ -42,6 +56,19 @@
     "2"
    ],
    "wild_ball": "2"
+  },
+  {
+   "game": "PICK 4",
+   "slug": "pick-4",
+   "date": "12/31/2026",
+   "draw": "Evening",
+   "numbers": [
+    "3",
+    "8",
+    "4",
+    "8"
+   ],
+   "wild_ball": "1"
   },
   {
    "game": "PICK 3",
@@ -56,6 +83,18 @@
    "wild_ball": "2"
   },
   {
+   "game": "PICK 3",
+   "slug": "pick-3",
+   "date": "12/31/2026",
+   "draw": "Evening",
+   "numbers": [
+    "9",
+    "2",
+    "4"
+   ],
+   "wild_ball": "1"
+  },
+  {
    "game": "PICK 2",
    "slug": "pick-2",
    "date": "12/31/2026",
@@ -65,6 +104,48 @@
     "7"
    ],
    "wild_ball": "2"
+  },
+  {
+   "game": "PICK 2",
+   "slug": "pick-2",
+   "date": "12/31/2026",
+   "draw": "Evening",
+   "numbers": [
+    "7",
+    "0"
+   ],
+   "wild_ball": "1"
+  },
+  {
+   "game": "Match 6",
+   "slug": "match-6",
+   "date": "12/31/2026",
+   "draw": "",
+   "numbers": [
+    "6",
+    "12",
+    "15",
+    "23",
+    "31",
+    "41"
+   ],
+   "next_jackpot": "$1,400,000",
+   "next_draw": "01/01/2027"
+  },
+  {
+   "game": "Cash 5",
+   "slug": "cash-5",
+   "date": "12/31/2026",
+   "draw": "",
+   "numbers": [
+    "8",
+    "18",
+    "21",
+    "25",
+    "30"
+   ],
+   "next_jackpot": "$200,000",
+   "next_draw": "01/01/2027"
   },
   {
    "game": "Treasure Hunt",

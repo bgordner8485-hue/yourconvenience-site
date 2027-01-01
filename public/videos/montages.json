@@ -14,18 +14,30 @@
     },
     "month": {
       "period": "month",
-      "label": "NOVEMBER 2026",
-      "built": "2026-12-01T23:16:50+00:00",
-      "count": 200,
-      "total": 46200.0,
+      "label": "DECEMBER 2026",
+      "built": "2027-01-01T23:13:42+00:00",
+      "count": 240,
+      "total": 90345.0,
       "seconds": 150.3,
-      "song": "Who Saved Who",
+      "song": "We Kept the Table",
       "src": "/videos/month-latest.mp4",
-      "archive_file": "month-2026-12-01.mp4",
+      "archive_file": "month-2027-01-01.mp4",
       "release_tag": "montages"
     }
   },
   "archive": [
+    {
+      "period": "month",
+      "label": "DECEMBER 2026",
+      "built": "2027-01-01T23:13:42+00:00",
+      "count": 240,
+      "total": 90345.0,
+      "seconds": 150.3,
+      "song": "We Kept the Table",
+      "src": "/videos/month-latest.mp4",
+      "archive_file": "month-2027-01-01.mp4",
+      "release_tag": "montages"
+    },
     {
       "period": "week",
       "label": "",

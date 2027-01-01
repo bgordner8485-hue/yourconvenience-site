@@ -1,6 +1,71 @@
 {
- "updated": "2027-01-01T18:23:38+00:00",
+ "updated": "2027-01-01T19:22:22+00:00",
  "draws": [
+  {
+   "game": "Treasure Hunt",
+   "slug": "treasure-hunt",
+   "date": "01/01/2027",
+   "draw": "",
+   "numbers": [
+    "4",
+    "7",
+    "17",
+    "25",
+    "28"
+   ],
+   "next_jackpot": "$30,000",
+   "next_draw": "01/02/2027"
+  },
+  {
+   "game": "PICK 5",
+   "slug": "pick-5",
+   "date": "01/01/2027",
+   "draw": "Day",
+   "numbers": [
+    "3",
+    "9",
+    "0",
+    "8",
+    "4"
+   ],
+   "wild_ball": "5"
+  },
+  {
+   "game": "PICK 4",
+   "slug": "pick-4",
+   "date": "01/01/2027",
+   "draw": "Day",
+   "numbers": [
+    "5",
+    "5",
+    "1",
+    "7"
+   ],
+   "wild_ball": "5"
+  },
+  {
+   "game": "PICK 3",
+   "slug": "pick-3",
+   "date": "01/01/2027",
+   "draw": "Day",
+   "numbers": [
+    "5",
+    "8",
+    "4"
+   ],
+   "wild_ball": "5"
+  },
+  {
+   "game": "PICK 2",
+   "slug": "pick-2",
+   "date": "01/01/2027",
+   "draw": "Day",
+   "numbers": [
+    "6",
+    "4"
+   ],
+   "wild_ball": "5"
+  },
   {
    "game": "Treasure Hunt",
    "slug": "treasure-hunt",

@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T03:23:55+00:00",
+ "updated": "2027-01-02T04:23:02+00:00",
  "draws": [
   {
    "game": "Treasure Hunt",
@@ -115,6 +115,20 @@
     "7"
    ],
    "wild_ball": "8"
+  },
+  {
+   "game": "Mega Millions",
+   "slug": "mega-millions",
+   "date": "01/01/2027",
+   "draw": "",
+   "numbers": [
+    "15",
+    "17",
+    "21",
+    "41",
+    "69"
+   ],
+   "mega_ball": "4"
   },
   {
    "game": "Match 6",
